@@ -1,0 +1,328 @@
+{
+  "revision": 38,
+  "settings": {
+    "tagline": "以羽为誓，陪你再开一局。",
+    "contact": "团长微信：B109288"
+  },
+  "persons": [
+    {
+      "id": "5f04d21f75cf4562b19138915451e1df",
+      "name": "贺言",
+      "rank": "历巅 S渔女 A提琴A宿伞",
+      "playstyle": "代打 教学",
+      "faction": "监管",
+      "image": "b87ddcad57c242dabd9dbd6d83e15a15.webp",
+      "audio": "485600d562eb43158a0e7336dbc3b93e.mp3",
+      "created_at": "2026-12-28T13:09:13+00:00",
+      "updated_at": "2026-12-28T15:54:04+00:00"
+    },
+    {
+      "id": "e8053f511fa94b3b830e83787d5b6ac5",
+      "name": "鉴借",
+      "rank": "加页六阶 排位五阶",
+      "playstyle": "陪玩",
+      "faction": "求生",
+      "image": "2100f0a3bf3f4a13a0abc0b45c9e975d.webp",
+      "audio": "8178b6a5722f46b7b68d03312db44edf.mp3",
+      "created_at": "2026-12-28T13:27:37+00:00",
+      "updated_at": "2026-12-28T14:29:09+00:00"
+    },
+    {
+      "id": "74d31991e81f4867872fa24dcd015515",
+      "name": "韵脂",
+      "rank": "六阶",
+      "playstyle": "娱乐",
+      "faction": "双阵营 加页",
+      "image": "14c87504cfad4d79b8fec7edc84c572f.webp",
+      "audio": "538b1bac600445eb8329cea6dae7ba9e.mp3",
+      "created_at": "2026-12-28T13:42:40+00:00",
+      "updated_at": "2026-12-28T13:42:40+00:00"
+    },
+    {
+      "id": "86b7ab5e1eda4c849ad955230412cb62",
+      "name": "聪明的绿色恐龙",
+      "rank": "四阶",
+      "playstyle": "娱乐",
+      "faction": "加页手记",
+      "image": "1f8a991776c64f97a8e5f55792e007bf.webp",
+      "audio": "120d55b2f01a4157a692576108dc0e6e.mp3",
+      "created_at": "2026-12-28T13:47:39+00:00",
+      "updated_at": "2026-12-28T13:47:39+00:00"
+    },
+    {
+      "id": "76620b25cd3b4cecb653bc0027bdc8f8",
+      "name": "誓言",
+      "rank": "三阶",
+      "playstyle": "娱乐陪",
+      "faction": "求生",
+      "image": "b56f792ed54b41fab2abd4daef569906.webp",
+      "audio": "bcee174f05df42fd966584a504b22cd9.mp3",
+      "created_at": "2026-12-28T13:52:06+00:00",
+      "updated_at": "2026-12-28T14:28:57+00:00"
+    },
+    {
+      "id": "c92490088369402fa8d0cfcdfe202278",
+      "name": "念恨",
+      "rank": "五阶",
+      "playstyle": "娱乐",
+      "faction": "加页",
+      "image": "bcc9eb07dca4464a81c04549f2fe64ef.webp",
+      "audio": "e670d89f81b344e0b3f77c964338f664.mp3",
+      "created_at": "2026-12-28T14:28:05+00:00",
+      "updated_at": "2026-12-28T14:28:05+00:00"
+    },
+    {
+      "id": "8100b8b6c3184bebbac0395ae6c61df9",
+      "name": "池沅",
+      "rank": "六阶",
+      "playstyle": "技术 加页陪",
+      "faction": "求生",
+      "image": "2d179c58f75d4a73b8e4aefdf5f8cfbb.webp",
+      "audio": "88e6ab6d99174b178785174d57ce306a.mp3",
+      "created_at": "2026-12-28T14:34:17+00:00",
+      "updated_at": "2026-12-28T14:34:17+00:00"
+    },
+    {
+      "id": "bf57c2d487d34c1cb1df7bb5d9bd4010",
+      "name": "青娃",
+      "rank": "四阶",
+      "playstyle": "娱乐",
+      "faction": "求生 加页",
+      "image": "1aff73ea48dc465d94588dd28f354afb.webp",
+      "audio": "06d9233e4a5148c5821e8d0aa648de12.mp3",
+      "created_at": "2026-12-28T14:57:39+00:00",
+      "updated_at": "2026-12-28T14:57:39+00:00"
+    },
+    {
+      "id": "b10fdebeb0db447a9de0d3c5fd1f0ef9",
+      "name": "熊大",
+      "rank": "求生三阶",
+      "playstyle": "娱乐",
+      "faction": "加页",
+      "image": "26cbfb1859794121986bb239864b750e.webp",
+      "audio": "041f2759d079407fba07ef34d73b91d8.mp3",
+      "created_at": "2026-12-28T15:02:54+00:00",
+      "updated_at": "2026-12-28T15:02:54+00:00"
+    },
+    {
+      "id": "7a50c4664252432a8c5234267bd5ab00",
+      "name": "小麦",
+      "rank": "五阶",
+      "playstyle": "全能",
+      "faction": "求生",
+      "image": "f1b65a2ef7954e2f8faab929dfe5db77.webp",
+      "audio": "673d35243f55446da9b930553d2463ec.mp3",
+      "created_at": "2026-12-28T15:10:04+00:00",
+      "updated_at": "2026-12-28T15:10:04+00:00"
+    },
+    {
+      "id": "9cd6b4180b82447f9ac081399485430e",
+      "name": "聪明的粉色恐龙",
+      "rank": "三阶",
+      "playstyle": "娱乐",
+      "faction": "求生",
+      "image": "1094144b00ed4114890ac6af461da7dd.webp",
+      "audio": "b9aaae9010834570bbfd1b0c73fb64c8.mp3",
+      "created_at": "2026-12-28T15:12:45+00:00",
+      "updated_at": "2026-12-28T15:12:45+00:00"
+    },
+    {
+      "id": "12db9206ca5f4d73835820520d647c85",
+      "name": "尘曦",
+      "rank": "求生四阶",
+      "playstyle": "娱乐",
+      "faction": "加页五阶",
+      "image": "a5b4ef9f52154f19a06628be4e7b6d06.webp",
+      "audio": "f467a30a60204c46b901aba35a0b7688.mp3",
+      "created_at": "2026-12-28T15:17:10+00:00",
+      "updated_at": "2026-12-28T15:17:10+00:00"
+    },
+    {
+      "id": "11612a7a2e9b438ab3719af3fc3c8817",
+      "name": "XT.",
+      "rank": "三阶",
+      "playstyle": "娱乐",
+      "faction": "求生",
+      "image": "0a4b1cc6fb7341809ec128f96547e915.webp",
+      "audio": "9672898560b1481ab7c1045ba281c729.mp3",
+      "created_at": "2026-12-28T15:19:27+00:00",
+      "updated_at": "2026-12-28T15:19:27+00:00"
+    },
+    {
+      "id": "547ee9980cd8494a8d371eb9ddde525b",
+      "name": "涔吁",
+      "rank": "三阶",
+      "playstyle": "娱乐",
+      "faction": "求生",
+      "image": "830807f87e4749fa89e2036f7a0c6bdf.webp",
+      "audio": "c559172a1ed54b70965e56262dd0a89b.mp3",
+      "created_at": "2026-12-28T15:26:24+00:00",
+      "updated_at": "2026-12-28T15:26:24+00:00"
+    },
+    {
+      "id": "ebdb55577a0749389994329ae07ecd3e",
+      "name": "搁浅",
+      "rank": "四阶",
+      "playstyle": "娱乐",
+      "faction": "求生 加页",
+      "image": "cfa7449bfb9746f7b0c46f64b63c363b.webp",
+      "audio": "e937ed79ee5444e99871918a8d9eda3a.mp3",
+      "created_at": "2026-12-28T15:28:49+00:00",
+      "updated_at": "2026-12-28T15:28:49+00:00"
+    },
+    {
+      "id": "c63033066fa5459193d63076af80a862",
+      "name": "弈",
+      "rank": "五阶",
+      "playstyle": "陪玩",
+      "faction": "加页",
+      "image": "00a8d9e7747645718452c98157466c5d.webp",
+      "audio": "76dc0693b9614acb8901cb601bf68a4c.mp3",
+      "created_at": "2026-12-28T15:32:28+00:00",
+      "updated_at": "2026-12-28T15:32:28+00:00"
+    },
+    {
+      "id": "211c449816934bbf966442a52edf9bbc",
+      "name": "鱼",
+      "rank": "四阶",
+      "playstyle": "娱乐",
+      "faction": "求生",
+      "image": "362bf9d9ba06432dab60457e8988918a.webp",
+      "audio": null,
+      "created_at": "2026-12-28T15:34:17+00:00",
+      "updated_at": "2026-12-28T15:34:17+00:00"
+    },
+    {
+      "id": "318635e33f3f43d79d8a089cf4bc57b6",
+      "name": "王总",
+      "rank": "三阶",
+      "playstyle": "娱乐",
+      "faction": "求生",
+      "image": "2ed7000d6aa94a02b9d8c1f73f5299ac.webp",
+      "audio": "f6a41a465bde4a5daae36176db6d6f96.mp3",
+      "created_at": "2026-12-28T15:37:11+00:00",
+      "updated_at": "2026-12-28T15:37:11+00:00"
+    },
+    {
+      "id": "1263d92546a04385bc1d97bbf499aa0a",
+      "name": "Fsyy",
+      "rank": "六阶",
+      "playstyle": "娱乐",
+      "faction": "求生 加页",
+      "image": "b1cbcb88b4244dd1ad9e6d9cb7f2519d.webp",
+      "audio": null,
+      "created_at": "2026-12-28T15:46:52+00:00",
+      "updated_at": "2026-12-28T15:46:52+00:00"
+    },
+    {
+      "id": "750ec0b1e0744e81927574bc0657df50",
+      "name": "Mohi",
+      "rank": "四阶",
+      "playstyle": "娱乐",
+      "faction": "求生 加页",
+      "image": "95802a8dd970408b8dfb42140323e9fc.webp",
+      "audio": null,
+      "created_at": "2026-12-28T15:48:06+00:00",
+      "updated_at": "2026-12-28T15:48:06+00:00"
+    },
+    {
+      "id": "afdc506147f643148f358d0c04da5935",
+      "name": "U",
+      "rank": "六阶",
+      "playstyle": "技术",
+      "faction": "求生",
+      "image": "b030a3c450654d93bcd4f6581006eb0c.webp",
+      "audio": "42e03c8466154a7696fc30fabf8ea593.mp3",
+      "created_at": "2026-12-28T15:48:43+00:00",
+      "updated_at": "2026-12-28T16:07:19+00:00"
+    },
+    {
+      "id": "356d2c35ddc148569dcd9f8e738f7a2c",
+      "name": "王文王",
+      "rank": "五阶",
+      "playstyle": "娱乐",
+      "faction": "求生",
+      "image": "dfd46380890041dc949303aad5350209.webp",
+      "audio": null,
+      "created_at": "2026-12-28T15:49:57+00:00",
+      "updated_at": "2026-12-28T15:49:57+00:00"
+    },
+    {
+      "id": "c6efb1936fc74415bd78ec9dc0524258",
+      "name": "骁",
+      "rank": "三阶",
+      "playstyle": "娱乐",
+      "faction": "求生",
+      "image": "356d3c26e0ab46f9aea2af728248bc37.webp",
+      "audio": null,
+      "created_at": "2026-12-28T15:50:59+00:00",
+      "updated_at": "2026-12-28T15:50:59+00:00"
+    },
+    {
+      "id": "6cd1c2da5ef24870a228687bd58ef2c2",
+      "name": "在睡觉",
+      "rank": "历巅 S小说 S调酒",
+      "playstyle": "技术",
+      "faction": "求生",
+      "image": "3d47e9ec5e84451d99e1acae5fc791d0.webp",
+      "audio": null,
+      "created_at": "2026-12-28T15:53:27+00:00",
+      "updated_at": "2026-12-28T15:53:27+00:00"
+    },
+    {
+      "id": "62ae49ee7b9b49e5a9161488a24fbeb0",
+      "name": "冬天会周而复始",
+      "rank": "三阶",
+      "playstyle": "娱乐",
+      "faction": "求生 加页",
+      "image": "f7ecb45a4a8c4a18bf504764b793b97a.webp",
+      "audio": null,
+      "created_at": "2026-12-28T15:57:26+00:00",
+      "updated_at": "2026-12-28T15:57:26+00:00"
+    },
+    {
+      "id": "873d7106aa5d4870ae601397794740a3",
+      "name": "衬衫",
+      "rank": "五阶",
+      "playstyle": "娱乐",
+      "faction": "求生 加页",
+      "image": "a1a84745a82843809c2f8e5634bf6faa.webp",
+      "audio": null,
+      "created_at": "2026-12-28T15:59:35+00:00",
+      "updated_at": "2026-12-28T15:59:35+00:00"
+    },
+    {
+      "id": "d591d273501a4750819919168d838837",
+      "name": "心安",
+      "rank": "求生巅七107星",
+      "playstyle": "技术",
+      "faction": "加页七阶",
+      "image": "753d002f3ebf4fe2bb765f1da6034733.webp",
+      "audio": null,
+      "created_at": "2026-12-28T16:03:37+00:00",
+      "updated_at": "2026-12-28T16:03:37+00:00"
+    },
+    {
+      "id": "e0dce65539ab4bf1b6837b0c34bc6dd9",
+      "name": "厌世情",
+      "rank": "五阶",
+      "playstyle": "陪玩",
+      "faction": "求生 加页",
+      "image": "32a11d09f530479d8dfbe78943f7ca32.webp",
+      "audio": null,
+      "created_at": "2026-12-28T16:05:20+00:00",
+      "updated_at": "2026-12-28T16:05:20+00:00"
+    },
+    {
+      "id": "b137dfb0f30349d8ac5f01b886b059a4",
+      "name": "菠菜",
+      "rank": "巅七百星",
+      "playstyle": "技术",
+      "faction": "求生",
+      "image": "b5ccd0388fc145c7b139c78495263787.webp",
+      "audio": null,
+      "created_at": "2026-12-28T16:06:01+00:00",
+      "updated_at": "2026-12-28T16:06:01+00:00"
+    }
+  ]
+}
