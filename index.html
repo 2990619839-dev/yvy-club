@@ -10,18 +10,13 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="YvY · 羽翼国度｜第五人格陪玩代练俱乐部">
   <meta property="og:description" content="第五人格陪玩、代练与教学。翻开 YvY 羽翼名册，找到合拍的那一位。">
-<meta property="og:image" content="https://2990619839-dev.github.io/yvy-club/assets/img/og-cover.png">
-<meta property="og:url" content="https://2990619839-dev.github.io/yvy-club/">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://2990619839-dev.github.io/yvy-club/">
   <link rel="icon" type="image/png" sizes="128x128" href="assets/img/favicon.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png">
   <link rel="stylesheet" href="assets/css/public.css">
-  <link rel="stylesheet" href="assets/css/bgm.css">
+  <link rel="stylesheet" href="assets/css/roster-filters.css">
   <script src="assets/js/public.js" defer></script>
-<script src="assets/js/offline-extra.js" defer></script>
-<script src="assets/js/bgm.js" defer></script>
-</head>
+  <script src="assets/js/roster-filters.js" defer></script>
+<script src="assets/js/offline-extra.js" defer></script><link rel="stylesheet" href="assets/css/bgm.css"><script src="assets/js/bgm.js" defer></script><meta property="og:image" content="https://2990619839-dev.github.io/yvy-club/assets/img/og-cover.png"><meta property="og:url" content="https://2990619839-dev.github.io/yvy-club/"><meta name="twitter:card" content="summary_large_image"><link rel="canonical" href="https://2990619839-dev.github.io/yvy-club/"></head>
 <body class="public-page offline-page">
   <a class="skip-link" href="#roster">直接查看名册</a>
 
@@ -112,7 +107,6 @@
             <li>陪玩</li>
             <li>代练</li>
             <li>教学</li>
-            <li>娱乐局</li>
           </ul>
         </div>
       </div>
@@ -127,6 +121,50 @@
           </div>
           <p class="section__copy">段位、玩法与阵营，是每个人留在名册里的记号。<br>点开语音，听他们亲口介绍自己。</p>
         </header>
+        <div class="roster-filters" id="rosterFilters" role="group" aria-label="名册筛选">
+          <div class="roster-filters__head">
+            <span class="roster-filters__title">筛选名册</span>
+            <span class="roster-filters__hint">点击词条可排除，再次点击恢复</span>
+          </div>
+          
+          <div class="filter-row" data-filter-group="faction">
+            <span class="filter-row__label" id="filterGroup1">阵营</span>
+            <div class="filter-row__options" role="group" aria-labelledby="filterGroup1">
+              
+              <button class="filter-chip" type="button" data-filter-option="监管" aria-pressed="true" aria-controls="rosterMount" title="点击排除，再次点击恢复">监管</button>
+              
+              <button class="filter-chip" type="button" data-filter-option="求生" aria-pressed="true" aria-controls="rosterMount" title="点击排除，再次点击恢复">求生</button>
+              
+              <button class="filter-chip" type="button" data-filter-option="加页手记" aria-pressed="true" aria-controls="rosterMount" title="点击排除，再次点击恢复">加页手记</button>
+              
+            </div>
+          </div>
+          
+          <div class="filter-row" data-filter-group="need">
+            <span class="filter-row__label" id="filterGroup2">需求</span>
+            <div class="filter-row__options" role="group" aria-labelledby="filterGroup2">
+              
+              <button class="filter-chip" type="button" data-filter-option="技术" aria-pressed="true" aria-controls="rosterMount" title="点击排除，再次点击恢复">技术</button>
+              
+              <button class="filter-chip" type="button" data-filter-option="娱乐" aria-pressed="true" aria-controls="rosterMount" title="点击排除，再次点击恢复">娱乐</button>
+              
+            </div>
+          </div>
+          
+          <div class="filter-row" data-filter-group="gender">
+            <span class="filter-row__label" id="filterGroup3">性别</span>
+            <div class="filter-row__options" role="group" aria-labelledby="filterGroup3">
+              
+              <button class="filter-chip" type="button" data-filter-option="男陪" aria-pressed="true" aria-controls="rosterMount" title="点击排除，再次点击恢复">男陪</button>
+              
+              <button class="filter-chip" type="button" data-filter-option="女陪" aria-pressed="true" aria-controls="rosterMount" title="点击排除，再次点击恢复">女陪</button>
+              
+              <button class="filter-chip" type="button" data-filter-option="代打" aria-pressed="true" aria-controls="rosterMount" title="点击排除，再次点击恢复">代打</button>
+              
+            </div>
+          </div>
+          
+        </div>
         <div id="rosterMount">
           <div class="roster__meta">
   <span class="roster__count">共 29 位成员</span>
@@ -136,7 +174,7 @@
 
 <div class="person-grid">
   
-  <article class="person-card" style="--index: 0">
+  <article class="person-card" style="--index: 0" data-filter-faction="求生|加页手记" data-filter-need="娱乐" data-filter-gender="女陪">
     <div class="person-card__top">
       <span class="person-card__no">N° 01</span>
       <span class="person-card__star" aria-hidden="true">✦</span>
@@ -144,79 +182,21 @@
     </div>
 
     
-    <a class="portrait" href="media/images/2ed7000d6aa94a02b9d8c1f73f5299ac.webp" target="_blank" rel="noopener" aria-label="查看 王总 的展示图">
-      <img src="media/thumbs/2ed7000d6aa94a02b9d8c1f73f5299ac.webp" alt="王总 的展示图" loading="lazy" decoding="async" fetchpriority="low">
+    <a class="portrait" href="media/images/cfa7449bfb9746f7b0c46f64b63c363b.webp" target="_blank" rel="noopener" aria-label="查看 搁浅 的展示图">
+      <img src="media/thumbs/cfa7449bfb9746f7b0c46f64b63c363b.webp" alt="搁浅 的展示图" loading="lazy" decoding="async" fetchpriority="low">
       <span class="portrait__view" aria-hidden="true">查看原图</span>
     </a>
     
 
     <div class="person-card__body">
       <div class="person-card__name-row">
-        <h3 class="person-card__name">王总</h3>
+        <h3 class="person-card__name">搁浅</h3>
         <span class="person-card__rule" aria-hidden="true"></span>
       </div>
 
       <div class="tag-row">
         
-        <span class="tag tag--rank"><span class="sr-only">段位：</span>三阶</span>
-        
-        
-        <span class="tag tag--service"><span class="sr-only">玩法：</span>娱乐</span>
-        
-        
-        <span class="tag tag--faction"><span class="sr-only">阵营：</span>求生</span>
-        
-      </div>
-
-      
-      <div class="voice" data-audio-url="media/audio/f6a41a465bde4a5daae36176db6d6f96.mp3">
-        <button class="voice__toggle" type="button" aria-label="播放 王总 的语音介绍" aria-pressed="false">
-          <svg class="voice__icon voice__icon--play" viewbox="0 0 20 20" aria-hidden="true">
-            <path d="M7 4.4v11.2c0 .8.9 1.3 1.6.9l8.4-5.6c.6-.4.6-1.4 0-1.8L8.6 3.5C7.9 3.1 7 3.6 7 4.4Z" fill="currentColor"></path>
-          </svg>
-          <svg class="voice__icon voice__icon--pause" viewbox="0 0 20 20" aria-hidden="true">
-            <rect x="5" y="4" width="3.6" height="12" rx=".8" fill="currentColor"></rect>
-            <rect x="11.4" y="4" width="3.6" height="12" rx=".8" fill="currentColor"></rect>
-          </svg>
-        </button>
-        <div class="voice__panel">
-          <div class="voice__meta">
-            <span class="voice__title">语音介绍</span>
-            <span class="voice__time">00:00 / --:--</span>
-          </div>
-          <div class="voice__wave" aria-hidden="true">
-            <span style="--h: 29%"></span><span style="--h: 66%"></span><span style="--h: 39%"></span><span style="--h: 76%"></span><span style="--h: 49%"></span><span style="--h: 22%"></span><span style="--h: 59%"></span><span style="--h: 32%"></span><span style="--h: 69%"></span><span style="--h: 42%"></span><span style="--h: 79%"></span><span style="--h: 52%"></span><span style="--h: 25%"></span><span style="--h: 62%"></span><span style="--h: 35%"></span><span style="--h: 72%"></span><span style="--h: 45%"></span><span style="--h: 18%"></span><span style="--h: 55%"></span><span style="--h: 28%"></span><span style="--h: 65%"></span><span style="--h: 38%"></span>
-          </div>
-          <input class="voice__seek" type="range" min="0" max="1000" value="0" step="1" aria-label="王总 的语音播放进度" disabled>
-        </div>
-      </div>
-      
-    </div>
-  </article>
-  
-  <article class="person-card" style="--index: 1">
-    <div class="person-card__top">
-      <span class="person-card__no">N° 02</span>
-      <span class="person-card__star" aria-hidden="true">✦</span>
-      <span class="person-card__club">YvY</span>
-    </div>
-
-    
-    <a class="portrait" href="media/images/f7ecb45a4a8c4a18bf504764b793b97a.webp" target="_blank" rel="noopener" aria-label="查看 冬天会周而复始 的展示图">
-      <img src="media/thumbs/f7ecb45a4a8c4a18bf504764b793b97a.webp" alt="冬天会周而复始 的展示图" loading="lazy" decoding="async" fetchpriority="low">
-      <span class="portrait__view" aria-hidden="true">查看原图</span>
-    </a>
-    
-
-    <div class="person-card__body">
-      <div class="person-card__name-row">
-        <h3 class="person-card__name">冬天会周而复始</h3>
-        <span class="person-card__rule" aria-hidden="true"></span>
-      </div>
-
-      <div class="tag-row">
-        
-        <span class="tag tag--rank"><span class="sr-only">段位：</span>三阶</span>
+        <span class="tag tag--rank"><span class="sr-only">段位：</span>四阶</span>
         
         
         <span class="tag tag--service"><span class="sr-only">玩法：</span>娱乐</span>
@@ -227,90 +207,8 @@
       </div>
 
       
-      <div class="voice voice--empty">
-        <span class="voice__empty-icon" aria-hidden="true">♪</span>
-        <span>语音介绍 · 待上传</span>
-      </div>
-      
-    </div>
-  </article>
-  
-  <article class="person-card" style="--index: 2">
-    <div class="person-card__top">
-      <span class="person-card__no">N° 03</span>
-      <span class="person-card__star" aria-hidden="true">✦</span>
-      <span class="person-card__club">YvY</span>
-    </div>
-
-    
-    <a class="portrait" href="media/images/753d002f3ebf4fe2bb765f1da6034733.webp" target="_blank" rel="noopener" aria-label="查看 心安 的展示图">
-      <img src="media/thumbs/753d002f3ebf4fe2bb765f1da6034733.webp" alt="心安 的展示图" loading="lazy" decoding="async" fetchpriority="low">
-      <span class="portrait__view" aria-hidden="true">查看原图</span>
-    </a>
-    
-
-    <div class="person-card__body">
-      <div class="person-card__name-row">
-        <h3 class="person-card__name">心安</h3>
-        <span class="person-card__rule" aria-hidden="true"></span>
-      </div>
-
-      <div class="tag-row">
-        
-        <span class="tag tag--rank"><span class="sr-only">段位：</span>求生巅七107星</span>
-        
-        
-        <span class="tag tag--service"><span class="sr-only">玩法：</span>技术</span>
-        
-        
-        <span class="tag tag--faction"><span class="sr-only">阵营：</span>加页七阶</span>
-        
-      </div>
-
-      
-      <div class="voice voice--empty">
-        <span class="voice__empty-icon" aria-hidden="true">♪</span>
-        <span>语音介绍 · 待上传</span>
-      </div>
-      
-    </div>
-  </article>
-  
-  <article class="person-card" style="--index: 3">
-    <div class="person-card__top">
-      <span class="person-card__no">N° 04</span>
-      <span class="person-card__star" aria-hidden="true">✦</span>
-      <span class="person-card__club">YvY</span>
-    </div>
-
-    
-    <a class="portrait" href="media/images/26cbfb1859794121986bb239864b750e.webp" target="_blank" rel="noopener" aria-label="查看 熊大 的展示图">
-      <img src="media/thumbs/26cbfb1859794121986bb239864b750e.webp" alt="熊大 的展示图" loading="lazy" decoding="async" fetchpriority="low">
-      <span class="portrait__view" aria-hidden="true">查看原图</span>
-    </a>
-    
-
-    <div class="person-card__body">
-      <div class="person-card__name-row">
-        <h3 class="person-card__name">熊大</h3>
-        <span class="person-card__rule" aria-hidden="true"></span>
-      </div>
-
-      <div class="tag-row">
-        
-        <span class="tag tag--rank"><span class="sr-only">段位：</span>求生三阶</span>
-        
-        
-        <span class="tag tag--service"><span class="sr-only">玩法：</span>娱乐</span>
-        
-        
-        <span class="tag tag--faction"><span class="sr-only">阵营：</span>加页</span>
-        
-      </div>
-
-      
-      <div class="voice" data-audio-url="media/audio/041f2759d079407fba07ef34d73b91d8.mp3">
-        <button class="voice__toggle" type="button" aria-label="播放 熊大 的语音介绍" aria-pressed="false">
+      <div class="voice" data-audio-url="media/audio/e937ed79ee5444e99871918a8d9eda3a.mp3">
+        <button class="voice__toggle" type="button" aria-label="播放 搁浅 的语音介绍" aria-pressed="false">
           <svg class="voice__icon voice__icon--play" viewbox="0 0 20 20" aria-hidden="true">
             <path d="M7 4.4v11.2c0 .8.9 1.3 1.6.9l8.4-5.6c.6-.4.6-1.4 0-1.8L8.6 3.5C7.9 3.1 7 3.6 7 4.4Z" fill="currentColor"></path>
           </svg>
@@ -327,132 +225,16 @@
           <div class="voice__wave" aria-hidden="true">
             <span style="--h: 29%"></span><span style="--h: 66%"></span><span style="--h: 39%"></span><span style="--h: 76%"></span><span style="--h: 49%"></span><span style="--h: 22%"></span><span style="--h: 59%"></span><span style="--h: 32%"></span><span style="--h: 69%"></span><span style="--h: 42%"></span><span style="--h: 79%"></span><span style="--h: 52%"></span><span style="--h: 25%"></span><span style="--h: 62%"></span><span style="--h: 35%"></span><span style="--h: 72%"></span><span style="--h: 45%"></span><span style="--h: 18%"></span><span style="--h: 55%"></span><span style="--h: 28%"></span><span style="--h: 65%"></span><span style="--h: 38%"></span>
           </div>
-          <input class="voice__seek" type="range" min="0" max="1000" value="0" step="1" aria-label="熊大 的语音播放进度" disabled>
+          <input class="voice__seek" type="range" min="0" max="1000" value="0" step="1" aria-label="搁浅 的语音播放进度" disabled>
         </div>
       </div>
       
     </div>
   </article>
   
-  <article class="person-card" style="--index: 4">
+  <article class="person-card" style="--index: 1" data-filter-faction="求生|加页手记" data-filter-need="娱乐" data-filter-gender="女陪">
     <div class="person-card__top">
-      <span class="person-card__no">N° 05</span>
-      <span class="person-card__star" aria-hidden="true">✦</span>
-      <span class="person-card__club">YvY</span>
-    </div>
-
-    
-    <a class="portrait" href="media/images/830807f87e4749fa89e2036f7a0c6bdf.webp" target="_blank" rel="noopener" aria-label="查看 涔吁 的展示图">
-      <img src="media/thumbs/830807f87e4749fa89e2036f7a0c6bdf.webp" alt="涔吁 的展示图" loading="lazy" decoding="async" fetchpriority="low">
-      <span class="portrait__view" aria-hidden="true">查看原图</span>
-    </a>
-    
-
-    <div class="person-card__body">
-      <div class="person-card__name-row">
-        <h3 class="person-card__name">涔吁</h3>
-        <span class="person-card__rule" aria-hidden="true"></span>
-      </div>
-
-      <div class="tag-row">
-        
-        <span class="tag tag--rank"><span class="sr-only">段位：</span>三阶</span>
-        
-        
-        <span class="tag tag--service"><span class="sr-only">玩法：</span>娱乐</span>
-        
-        
-        <span class="tag tag--faction"><span class="sr-only">阵营：</span>求生</span>
-        
-      </div>
-
-      
-      <div class="voice" data-audio-url="media/audio/c559172a1ed54b70965e56262dd0a89b.mp3">
-        <button class="voice__toggle" type="button" aria-label="播放 涔吁 的语音介绍" aria-pressed="false">
-          <svg class="voice__icon voice__icon--play" viewbox="0 0 20 20" aria-hidden="true">
-            <path d="M7 4.4v11.2c0 .8.9 1.3 1.6.9l8.4-5.6c.6-.4.6-1.4 0-1.8L8.6 3.5C7.9 3.1 7 3.6 7 4.4Z" fill="currentColor"></path>
-          </svg>
-          <svg class="voice__icon voice__icon--pause" viewbox="0 0 20 20" aria-hidden="true">
-            <rect x="5" y="4" width="3.6" height="12" rx=".8" fill="currentColor"></rect>
-            <rect x="11.4" y="4" width="3.6" height="12" rx=".8" fill="currentColor"></rect>
-          </svg>
-        </button>
-        <div class="voice__panel">
-          <div class="voice__meta">
-            <span class="voice__title">语音介绍</span>
-            <span class="voice__time">00:00 / --:--</span>
-          </div>
-          <div class="voice__wave" aria-hidden="true">
-            <span style="--h: 29%"></span><span style="--h: 66%"></span><span style="--h: 39%"></span><span style="--h: 76%"></span><span style="--h: 49%"></span><span style="--h: 22%"></span><span style="--h: 59%"></span><span style="--h: 32%"></span><span style="--h: 69%"></span><span style="--h: 42%"></span><span style="--h: 79%"></span><span style="--h: 52%"></span><span style="--h: 25%"></span><span style="--h: 62%"></span><span style="--h: 35%"></span><span style="--h: 72%"></span><span style="--h: 45%"></span><span style="--h: 18%"></span><span style="--h: 55%"></span><span style="--h: 28%"></span><span style="--h: 65%"></span><span style="--h: 38%"></span>
-          </div>
-          <input class="voice__seek" type="range" min="0" max="1000" value="0" step="1" aria-label="涔吁 的语音播放进度" disabled>
-        </div>
-      </div>
-      
-    </div>
-  </article>
-  
-  <article class="person-card" style="--index: 5">
-    <div class="person-card__top">
-      <span class="person-card__no">N° 06</span>
-      <span class="person-card__star" aria-hidden="true">✦</span>
-      <span class="person-card__club">YvY</span>
-    </div>
-
-    
-    <a class="portrait" href="media/images/00a8d9e7747645718452c98157466c5d.webp" target="_blank" rel="noopener" aria-label="查看 弈 的展示图">
-      <img src="media/thumbs/00a8d9e7747645718452c98157466c5d.webp" alt="弈 的展示图" loading="lazy" decoding="async" fetchpriority="low">
-      <span class="portrait__view" aria-hidden="true">查看原图</span>
-    </a>
-    
-
-    <div class="person-card__body">
-      <div class="person-card__name-row">
-        <h3 class="person-card__name">弈</h3>
-        <span class="person-card__rule" aria-hidden="true"></span>
-      </div>
-
-      <div class="tag-row">
-        
-        <span class="tag tag--rank"><span class="sr-only">段位：</span>五阶</span>
-        
-        
-        <span class="tag tag--service"><span class="sr-only">玩法：</span>陪玩</span>
-        
-        
-        <span class="tag tag--faction"><span class="sr-only">阵营：</span>加页</span>
-        
-      </div>
-
-      
-      <div class="voice" data-audio-url="media/audio/76dc0693b9614acb8901cb601bf68a4c.mp3">
-        <button class="voice__toggle" type="button" aria-label="播放 弈 的语音介绍" aria-pressed="false">
-          <svg class="voice__icon voice__icon--play" viewbox="0 0 20 20" aria-hidden="true">
-            <path d="M7 4.4v11.2c0 .8.9 1.3 1.6.9l8.4-5.6c.6-.4.6-1.4 0-1.8L8.6 3.5C7.9 3.1 7 3.6 7 4.4Z" fill="currentColor"></path>
-          </svg>
-          <svg class="voice__icon voice__icon--pause" viewbox="0 0 20 20" aria-hidden="true">
-            <rect x="5" y="4" width="3.6" height="12" rx=".8" fill="currentColor"></rect>
-            <rect x="11.4" y="4" width="3.6" height="12" rx=".8" fill="currentColor"></rect>
-          </svg>
-        </button>
-        <div class="voice__panel">
-          <div class="voice__meta">
-            <span class="voice__title">语音介绍</span>
-            <span class="voice__time">00:00 / --:--</span>
-          </div>
-          <div class="voice__wave" aria-hidden="true">
-            <span style="--h: 29%"></span><span style="--h: 66%"></span><span style="--h: 39%"></span><span style="--h: 76%"></span><span style="--h: 49%"></span><span style="--h: 22%"></span><span style="--h: 59%"></span><span style="--h: 32%"></span><span style="--h: 69%"></span><span style="--h: 42%"></span><span style="--h: 79%"></span><span style="--h: 52%"></span><span style="--h: 25%"></span><span style="--h: 62%"></span><span style="--h: 35%"></span><span style="--h: 72%"></span><span style="--h: 45%"></span><span style="--h: 18%"></span><span style="--h: 55%"></span><span style="--h: 28%"></span><span style="--h: 65%"></span><span style="--h: 38%"></span>
-          </div>
-          <input class="voice__seek" type="range" min="0" max="1000" value="0" step="1" aria-label="弈 的语音播放进度" disabled>
-        </div>
-      </div>
-      
-    </div>
-  </article>
-  
-  <article class="person-card" style="--index: 6">
-    <div class="person-card__top">
-      <span class="person-card__no">N° 07</span>
+      <span class="person-card__no">N° 02</span>
       <span class="person-card__star" aria-hidden="true">✦</span>
       <span class="person-card__club">YvY</span>
     </div>
@@ -508,9 +290,67 @@
     </div>
   </article>
   
-  <article class="person-card" style="--index: 7">
+  <article class="person-card" style="--index: 2" data-filter-faction="求生|加页手记" data-filter-need="娱乐" data-filter-gender="女陪">
     <div class="person-card__top">
-      <span class="person-card__no">N° 08</span>
+      <span class="person-card__no">N° 03</span>
+      <span class="person-card__star" aria-hidden="true">✦</span>
+      <span class="person-card__club">YvY</span>
+    </div>
+
+    
+    <a class="portrait" href="media/images/830807f87e4749fa89e2036f7a0c6bdf.webp" target="_blank" rel="noopener" aria-label="查看 涔吁 的展示图">
+      <img src="media/thumbs/830807f87e4749fa89e2036f7a0c6bdf.webp" alt="涔吁 的展示图" loading="lazy" decoding="async" fetchpriority="low">
+      <span class="portrait__view" aria-hidden="true">查看原图</span>
+    </a>
+    
+
+    <div class="person-card__body">
+      <div class="person-card__name-row">
+        <h3 class="person-card__name">涔吁</h3>
+        <span class="person-card__rule" aria-hidden="true"></span>
+      </div>
+
+      <div class="tag-row">
+        
+        <span class="tag tag--rank"><span class="sr-only">段位：</span>三阶</span>
+        
+        
+        <span class="tag tag--service"><span class="sr-only">玩法：</span>娱乐</span>
+        
+        
+        <span class="tag tag--faction"><span class="sr-only">阵营：</span>求生</span>
+        
+      </div>
+
+      
+      <div class="voice" data-audio-url="media/audio/c559172a1ed54b70965e56262dd0a89b.mp3">
+        <button class="voice__toggle" type="button" aria-label="播放 涔吁 的语音介绍" aria-pressed="false">
+          <svg class="voice__icon voice__icon--play" viewbox="0 0 20 20" aria-hidden="true">
+            <path d="M7 4.4v11.2c0 .8.9 1.3 1.6.9l8.4-5.6c.6-.4.6-1.4 0-1.8L8.6 3.5C7.9 3.1 7 3.6 7 4.4Z" fill="currentColor"></path>
+          </svg>
+          <svg class="voice__icon voice__icon--pause" viewbox="0 0 20 20" aria-hidden="true">
+            <rect x="5" y="4" width="3.6" height="12" rx=".8" fill="currentColor"></rect>
+            <rect x="11.4" y="4" width="3.6" height="12" rx=".8" fill="currentColor"></rect>
+          </svg>
+        </button>
+        <div class="voice__panel">
+          <div class="voice__meta">
+            <span class="voice__title">语音介绍</span>
+            <span class="voice__time">00:00 / --:--</span>
+          </div>
+          <div class="voice__wave" aria-hidden="true">
+            <span style="--h: 29%"></span><span style="--h: 66%"></span><span style="--h: 39%"></span><span style="--h: 76%"></span><span style="--h: 49%"></span><span style="--h: 22%"></span><span style="--h: 59%"></span><span style="--h: 32%"></span><span style="--h: 69%"></span><span style="--h: 42%"></span><span style="--h: 79%"></span><span style="--h: 52%"></span><span style="--h: 25%"></span><span style="--h: 62%"></span><span style="--h: 35%"></span><span style="--h: 72%"></span><span style="--h: 45%"></span><span style="--h: 18%"></span><span style="--h: 55%"></span><span style="--h: 28%"></span><span style="--h: 65%"></span><span style="--h: 38%"></span>
+          </div>
+          <input class="voice__seek" type="range" min="0" max="1000" value="0" step="1" aria-label="涔吁 的语音播放进度" disabled>
+        </div>
+      </div>
+      
+    </div>
+  </article>
+  
+  <article class="person-card" style="--index: 3" data-filter-faction="加页手记" data-filter-need="娱乐" data-filter-gender="女陪">
+    <div class="person-card__top">
+      <span class="person-card__no">N° 04</span>
       <span class="person-card__star" aria-hidden="true">✦</span>
       <span class="person-card__club">YvY</span>
     </div>
@@ -566,289 +406,9 @@
     </div>
   </article>
   
-  <article class="person-card" style="--index: 8">
+  <article class="person-card" style="--index: 4" data-filter-faction="求生|加页手记" data-filter-need="娱乐" data-filter-gender="女陪">
     <div class="person-card__top">
-      <span class="person-card__no">N° 09</span>
-      <span class="person-card__star" aria-hidden="true">✦</span>
-      <span class="person-card__club">YvY</span>
-    </div>
-
-    
-    <a class="portrait" href="media/images/a1a84745a82843809c2f8e5634bf6faa.webp" target="_blank" rel="noopener" aria-label="查看 衬衫 的展示图">
-      <img src="media/thumbs/a1a84745a82843809c2f8e5634bf6faa.webp" alt="衬衫 的展示图" loading="lazy" decoding="async" fetchpriority="low">
-      <span class="portrait__view" aria-hidden="true">查看原图</span>
-    </a>
-    
-
-    <div class="person-card__body">
-      <div class="person-card__name-row">
-        <h3 class="person-card__name">衬衫</h3>
-        <span class="person-card__rule" aria-hidden="true"></span>
-      </div>
-
-      <div class="tag-row">
-        
-        <span class="tag tag--rank"><span class="sr-only">段位：</span>五阶</span>
-        
-        
-        <span class="tag tag--service"><span class="sr-only">玩法：</span>娱乐</span>
-        
-        
-        <span class="tag tag--faction"><span class="sr-only">阵营：</span>求生 加页</span>
-        
-      </div>
-
-      
-      <div class="voice voice--empty">
-        <span class="voice__empty-icon" aria-hidden="true">♪</span>
-        <span>语音介绍 · 待上传</span>
-      </div>
-      
-    </div>
-  </article>
-  
-  <article class="person-card" style="--index: 9">
-    <div class="person-card__top">
-      <span class="person-card__no">N° 10</span>
-      <span class="person-card__star" aria-hidden="true">✦</span>
-      <span class="person-card__club">YvY</span>
-    </div>
-
-    
-    <a class="portrait" href="media/images/356d3c26e0ab46f9aea2af728248bc37.webp" target="_blank" rel="noopener" aria-label="查看 骁 的展示图">
-      <img src="media/thumbs/356d3c26e0ab46f9aea2af728248bc37.webp" alt="骁 的展示图" loading="lazy" decoding="async" fetchpriority="low">
-      <span class="portrait__view" aria-hidden="true">查看原图</span>
-    </a>
-    
-
-    <div class="person-card__body">
-      <div class="person-card__name-row">
-        <h3 class="person-card__name">骁</h3>
-        <span class="person-card__rule" aria-hidden="true"></span>
-      </div>
-
-      <div class="tag-row">
-        
-        <span class="tag tag--rank"><span class="sr-only">段位：</span>三阶</span>
-        
-        
-        <span class="tag tag--service"><span class="sr-only">玩法：</span>娱乐</span>
-        
-        
-        <span class="tag tag--faction"><span class="sr-only">阵营：</span>求生</span>
-        
-      </div>
-
-      
-      <div class="voice voice--empty">
-        <span class="voice__empty-icon" aria-hidden="true">♪</span>
-        <span>语音介绍 · 待上传</span>
-      </div>
-      
-    </div>
-  </article>
-  
-  <article class="person-card" style="--index: 10">
-    <div class="person-card__top">
-      <span class="person-card__no">N° 11</span>
-      <span class="person-card__star" aria-hidden="true">✦</span>
-      <span class="person-card__club">YvY</span>
-    </div>
-
-    
-    <a class="portrait" href="media/images/b1cbcb88b4244dd1ad9e6d9cb7f2519d.webp" target="_blank" rel="noopener" aria-label="查看 Fsyy 的展示图">
-      <img src="media/thumbs/b1cbcb88b4244dd1ad9e6d9cb7f2519d.webp" alt="Fsyy 的展示图" loading="lazy" decoding="async" fetchpriority="low">
-      <span class="portrait__view" aria-hidden="true">查看原图</span>
-    </a>
-    
-
-    <div class="person-card__body">
-      <div class="person-card__name-row">
-        <h3 class="person-card__name">Fsyy</h3>
-        <span class="person-card__rule" aria-hidden="true"></span>
-      </div>
-
-      <div class="tag-row">
-        
-        <span class="tag tag--rank"><span class="sr-only">段位：</span>六阶</span>
-        
-        
-        <span class="tag tag--service"><span class="sr-only">玩法：</span>娱乐</span>
-        
-        
-        <span class="tag tag--faction"><span class="sr-only">阵营：</span>求生 加页</span>
-        
-      </div>
-
-      
-      <div class="voice voice--empty">
-        <span class="voice__empty-icon" aria-hidden="true">♪</span>
-        <span>语音介绍 · 待上传</span>
-      </div>
-      
-    </div>
-  </article>
-  
-  <article class="person-card" style="--index: 11">
-    <div class="person-card__top">
-      <span class="person-card__no">N° 12</span>
-      <span class="person-card__star" aria-hidden="true">✦</span>
-      <span class="person-card__club">YvY</span>
-    </div>
-
-    
-    <a class="portrait" href="media/images/b5ccd0388fc145c7b139c78495263787.webp" target="_blank" rel="noopener" aria-label="查看 菠菜 的展示图">
-      <img src="media/thumbs/b5ccd0388fc145c7b139c78495263787.webp" alt="菠菜 的展示图" loading="lazy" decoding="async" fetchpriority="low">
-      <span class="portrait__view" aria-hidden="true">查看原图</span>
-    </a>
-    
-
-    <div class="person-card__body">
-      <div class="person-card__name-row">
-        <h3 class="person-card__name">菠菜</h3>
-        <span class="person-card__rule" aria-hidden="true"></span>
-      </div>
-
-      <div class="tag-row">
-        
-        <span class="tag tag--rank"><span class="sr-only">段位：</span>巅七百星</span>
-        
-        
-        <span class="tag tag--service"><span class="sr-only">玩法：</span>技术</span>
-        
-        
-        <span class="tag tag--faction"><span class="sr-only">阵营：</span>求生</span>
-        
-      </div>
-
-      
-      <div class="voice voice--empty">
-        <span class="voice__empty-icon" aria-hidden="true">♪</span>
-        <span>语音介绍 · 待上传</span>
-      </div>
-      
-    </div>
-  </article>
-  
-  <article class="person-card" style="--index: 12">
-    <div class="person-card__top">
-      <span class="person-card__no">N° 13</span>
-      <span class="person-card__star" aria-hidden="true">✦</span>
-      <span class="person-card__club">YvY</span>
-    </div>
-
-    
-    <a class="portrait" href="media/images/b56f792ed54b41fab2abd4daef569906.webp" target="_blank" rel="noopener" aria-label="查看 誓言 的展示图">
-      <img src="media/thumbs/b56f792ed54b41fab2abd4daef569906.webp" alt="誓言 的展示图" loading="lazy" decoding="async" fetchpriority="low">
-      <span class="portrait__view" aria-hidden="true">查看原图</span>
-    </a>
-    
-
-    <div class="person-card__body">
-      <div class="person-card__name-row">
-        <h3 class="person-card__name">誓言</h3>
-        <span class="person-card__rule" aria-hidden="true"></span>
-      </div>
-
-      <div class="tag-row">
-        
-        <span class="tag tag--rank"><span class="sr-only">段位：</span>三阶</span>
-        
-        
-        <span class="tag tag--service"><span class="sr-only">玩法：</span>娱乐陪</span>
-        
-        
-        <span class="tag tag--faction"><span class="sr-only">阵营：</span>求生</span>
-        
-      </div>
-
-      
-      <div class="voice" data-audio-url="media/audio/bcee174f05df42fd966584a504b22cd9.mp3">
-        <button class="voice__toggle" type="button" aria-label="播放 誓言 的语音介绍" aria-pressed="false">
-          <svg class="voice__icon voice__icon--play" viewbox="0 0 20 20" aria-hidden="true">
-            <path d="M7 4.4v11.2c0 .8.9 1.3 1.6.9l8.4-5.6c.6-.4.6-1.4 0-1.8L8.6 3.5C7.9 3.1 7 3.6 7 4.4Z" fill="currentColor"></path>
-          </svg>
-          <svg class="voice__icon voice__icon--pause" viewbox="0 0 20 20" aria-hidden="true">
-            <rect x="5" y="4" width="3.6" height="12" rx=".8" fill="currentColor"></rect>
-            <rect x="11.4" y="4" width="3.6" height="12" rx=".8" fill="currentColor"></rect>
-          </svg>
-        </button>
-        <div class="voice__panel">
-          <div class="voice__meta">
-            <span class="voice__title">语音介绍</span>
-            <span class="voice__time">00:00 / --:--</span>
-          </div>
-          <div class="voice__wave" aria-hidden="true">
-            <span style="--h: 29%"></span><span style="--h: 66%"></span><span style="--h: 39%"></span><span style="--h: 76%"></span><span style="--h: 49%"></span><span style="--h: 22%"></span><span style="--h: 59%"></span><span style="--h: 32%"></span><span style="--h: 69%"></span><span style="--h: 42%"></span><span style="--h: 79%"></span><span style="--h: 52%"></span><span style="--h: 25%"></span><span style="--h: 62%"></span><span style="--h: 35%"></span><span style="--h: 72%"></span><span style="--h: 45%"></span><span style="--h: 18%"></span><span style="--h: 55%"></span><span style="--h: 28%"></span><span style="--h: 65%"></span><span style="--h: 38%"></span>
-          </div>
-          <input class="voice__seek" type="range" min="0" max="1000" value="0" step="1" aria-label="誓言 的语音播放进度" disabled>
-        </div>
-      </div>
-      
-    </div>
-  </article>
-  
-  <article class="person-card" style="--index: 13">
-    <div class="person-card__top">
-      <span class="person-card__no">N° 14</span>
-      <span class="person-card__star" aria-hidden="true">✦</span>
-      <span class="person-card__club">YvY</span>
-    </div>
-
-    
-    <a class="portrait" href="media/images/2100f0a3bf3f4a13a0abc0b45c9e975d.webp" target="_blank" rel="noopener" aria-label="查看 鉴借 的展示图">
-      <img src="media/thumbs/2100f0a3bf3f4a13a0abc0b45c9e975d.webp" alt="鉴借 的展示图" loading="lazy" decoding="async" fetchpriority="low">
-      <span class="portrait__view" aria-hidden="true">查看原图</span>
-    </a>
-    
-
-    <div class="person-card__body">
-      <div class="person-card__name-row">
-        <h3 class="person-card__name">鉴借</h3>
-        <span class="person-card__rule" aria-hidden="true"></span>
-      </div>
-
-      <div class="tag-row">
-        
-        <span class="tag tag--rank"><span class="sr-only">段位：</span>加页六阶 排位五阶</span>
-        
-        
-        <span class="tag tag--service"><span class="sr-only">玩法：</span>陪玩</span>
-        
-        
-        <span class="tag tag--faction"><span class="sr-only">阵营：</span>求生</span>
-        
-      </div>
-
-      
-      <div class="voice" data-audio-url="media/audio/8178b6a5722f46b7b68d03312db44edf.mp3">
-        <button class="voice__toggle" type="button" aria-label="播放 鉴借 的语音介绍" aria-pressed="false">
-          <svg class="voice__icon voice__icon--play" viewbox="0 0 20 20" aria-hidden="true">
-            <path d="M7 4.4v11.2c0 .8.9 1.3 1.6.9l8.4-5.6c.6-.4.6-1.4 0-1.8L8.6 3.5C7.9 3.1 7 3.6 7 4.4Z" fill="currentColor"></path>
-          </svg>
-          <svg class="voice__icon voice__icon--pause" viewbox="0 0 20 20" aria-hidden="true">
-            <rect x="5" y="4" width="3.6" height="12" rx=".8" fill="currentColor"></rect>
-            <rect x="11.4" y="4" width="3.6" height="12" rx=".8" fill="currentColor"></rect>
-          </svg>
-        </button>
-        <div class="voice__panel">
-          <div class="voice__meta">
-            <span class="voice__title">语音介绍</span>
-            <span class="voice__time">00:00 / --:--</span>
-          </div>
-          <div class="voice__wave" aria-hidden="true">
-            <span style="--h: 29%"></span><span style="--h: 66%"></span><span style="--h: 39%"></span><span style="--h: 76%"></span><span style="--h: 49%"></span><span style="--h: 22%"></span><span style="--h: 59%"></span><span style="--h: 32%"></span><span style="--h: 69%"></span><span style="--h: 42%"></span><span style="--h: 79%"></span><span style="--h: 52%"></span><span style="--h: 25%"></span><span style="--h: 62%"></span><span style="--h: 35%"></span><span style="--h: 72%"></span><span style="--h: 45%"></span><span style="--h: 18%"></span><span style="--h: 55%"></span><span style="--h: 28%"></span><span style="--h: 65%"></span><span style="--h: 38%"></span>
-          </div>
-          <input class="voice__seek" type="range" min="0" max="1000" value="0" step="1" aria-label="鉴借 的语音播放进度" disabled>
-        </div>
-      </div>
-      
-    </div>
-  </article>
-  
-  <article class="person-card" style="--index: 14">
-    <div class="person-card__top">
-      <span class="person-card__no">N° 15</span>
+      <span class="person-card__no">N° 05</span>
       <span class="person-card__star" aria-hidden="true">✦</span>
       <span class="person-card__club">YvY</span>
     </div>
@@ -904,9 +464,9 @@
     </div>
   </article>
   
-  <article class="person-card" style="--index: 15">
+  <article class="person-card" style="--index: 5" data-filter-faction="监管" data-filter-need="技术" data-filter-gender="男陪|代打">
     <div class="person-card__top">
-      <span class="person-card__no">N° 16</span>
+      <span class="person-card__no">N° 06</span>
       <span class="person-card__star" aria-hidden="true">✦</span>
       <span class="person-card__club">YvY</span>
     </div>
@@ -962,32 +522,32 @@
     </div>
   </article>
   
-  <article class="person-card" style="--index: 16">
+  <article class="person-card" style="--index: 6" data-filter-faction="求生|加页手记" data-filter-need="技术|娱乐" data-filter-gender="女陪|代打">
     <div class="person-card__top">
-      <span class="person-card__no">N° 17</span>
+      <span class="person-card__no">N° 07</span>
       <span class="person-card__star" aria-hidden="true">✦</span>
       <span class="person-card__club">YvY</span>
     </div>
 
     
-    <a class="portrait" href="media/images/3d47e9ec5e84451d99e1acae5fc791d0.webp" target="_blank" rel="noopener" aria-label="查看 在睡觉 的展示图">
-      <img src="media/thumbs/3d47e9ec5e84451d99e1acae5fc791d0.webp" alt="在睡觉 的展示图" loading="lazy" decoding="async" fetchpriority="low">
+    <a class="portrait" href="media/images/2d179c58f75d4a73b8e4aefdf5f8cfbb.webp" target="_blank" rel="noopener" aria-label="查看 池沅 的展示图">
+      <img src="media/thumbs/2d179c58f75d4a73b8e4aefdf5f8cfbb.webp" alt="池沅 的展示图" loading="lazy" decoding="async" fetchpriority="low">
       <span class="portrait__view" aria-hidden="true">查看原图</span>
     </a>
     
 
     <div class="person-card__body">
       <div class="person-card__name-row">
-        <h3 class="person-card__name">在睡觉</h3>
+        <h3 class="person-card__name">池沅</h3>
         <span class="person-card__rule" aria-hidden="true"></span>
       </div>
 
       <div class="tag-row">
         
-        <span class="tag tag--rank"><span class="sr-only">段位：</span>历巅 S小说 S调酒</span>
+        <span class="tag tag--rank"><span class="sr-only">段位：</span>六阶</span>
         
         
-        <span class="tag tag--service"><span class="sr-only">玩法：</span>技术</span>
+        <span class="tag tag--service"><span class="sr-only">玩法：</span>技术 加页陪</span>
         
         
         <span class="tag tag--faction"><span class="sr-only">阵营：</span>求生</span>
@@ -995,17 +555,150 @@
       </div>
 
       
-      <div class="voice voice--empty">
-        <span class="voice__empty-icon" aria-hidden="true">♪</span>
-        <span>语音介绍 · 待上传</span>
+      <div class="voice" data-audio-url="media/audio/88e6ab6d99174b178785174d57ce306a.mp3">
+        <button class="voice__toggle" type="button" aria-label="播放 池沅 的语音介绍" aria-pressed="false">
+          <svg class="voice__icon voice__icon--play" viewbox="0 0 20 20" aria-hidden="true">
+            <path d="M7 4.4v11.2c0 .8.9 1.3 1.6.9l8.4-5.6c.6-.4.6-1.4 0-1.8L8.6 3.5C7.9 3.1 7 3.6 7 4.4Z" fill="currentColor"></path>
+          </svg>
+          <svg class="voice__icon voice__icon--pause" viewbox="0 0 20 20" aria-hidden="true">
+            <rect x="5" y="4" width="3.6" height="12" rx=".8" fill="currentColor"></rect>
+            <rect x="11.4" y="4" width="3.6" height="12" rx=".8" fill="currentColor"></rect>
+          </svg>
+        </button>
+        <div class="voice__panel">
+          <div class="voice__meta">
+            <span class="voice__title">语音介绍</span>
+            <span class="voice__time">00:00 / --:--</span>
+          </div>
+          <div class="voice__wave" aria-hidden="true">
+            <span style="--h: 29%"></span><span style="--h: 66%"></span><span style="--h: 39%"></span><span style="--h: 76%"></span><span style="--h: 49%"></span><span style="--h: 22%"></span><span style="--h: 59%"></span><span style="--h: 32%"></span><span style="--h: 69%"></span><span style="--h: 42%"></span><span style="--h: 79%"></span><span style="--h: 52%"></span><span style="--h: 25%"></span><span style="--h: 62%"></span><span style="--h: 35%"></span><span style="--h: 72%"></span><span style="--h: 45%"></span><span style="--h: 18%"></span><span style="--h: 55%"></span><span style="--h: 28%"></span><span style="--h: 65%"></span><span style="--h: 38%"></span>
+          </div>
+          <input class="voice__seek" type="range" min="0" max="1000" value="0" step="1" aria-label="池沅 的语音播放进度" disabled>
+        </div>
       </div>
       
     </div>
   </article>
   
-  <article class="person-card" style="--index: 17">
+  <article class="person-card" style="--index: 7" data-filter-faction="求生" data-filter-need="娱乐" data-filter-gender="女陪">
     <div class="person-card__top">
-      <span class="person-card__no">N° 18</span>
+      <span class="person-card__no">N° 08</span>
+      <span class="person-card__star" aria-hidden="true">✦</span>
+      <span class="person-card__club">YvY</span>
+    </div>
+
+    
+    <a class="portrait" href="media/images/b56f792ed54b41fab2abd4daef569906.webp" target="_blank" rel="noopener" aria-label="查看 誓言 的展示图">
+      <img src="media/thumbs/b56f792ed54b41fab2abd4daef569906.webp" alt="誓言 的展示图" loading="lazy" decoding="async" fetchpriority="low">
+      <span class="portrait__view" aria-hidden="true">查看原图</span>
+    </a>
+    
+
+    <div class="person-card__body">
+      <div class="person-card__name-row">
+        <h3 class="person-card__name">誓言</h3>
+        <span class="person-card__rule" aria-hidden="true"></span>
+      </div>
+
+      <div class="tag-row">
+        
+        <span class="tag tag--rank"><span class="sr-only">段位：</span>三阶</span>
+        
+        
+        <span class="tag tag--service"><span class="sr-only">玩法：</span>娱乐陪</span>
+        
+        
+        <span class="tag tag--faction"><span class="sr-only">阵营：</span>求生</span>
+        
+      </div>
+
+      
+      <div class="voice" data-audio-url="media/audio/bcee174f05df42fd966584a504b22cd9.mp3">
+        <button class="voice__toggle" type="button" aria-label="播放 誓言 的语音介绍" aria-pressed="false">
+          <svg class="voice__icon voice__icon--play" viewbox="0 0 20 20" aria-hidden="true">
+            <path d="M7 4.4v11.2c0 .8.9 1.3 1.6.9l8.4-5.6c.6-.4.6-1.4 0-1.8L8.6 3.5C7.9 3.1 7 3.6 7 4.4Z" fill="currentColor"></path>
+          </svg>
+          <svg class="voice__icon voice__icon--pause" viewbox="0 0 20 20" aria-hidden="true">
+            <rect x="5" y="4" width="3.6" height="12" rx=".8" fill="currentColor"></rect>
+            <rect x="11.4" y="4" width="3.6" height="12" rx=".8" fill="currentColor"></rect>
+          </svg>
+        </button>
+        <div class="voice__panel">
+          <div class="voice__meta">
+            <span class="voice__title">语音介绍</span>
+            <span class="voice__time">00:00 / --:--</span>
+          </div>
+          <div class="voice__wave" aria-hidden="true">
+            <span style="--h: 29%"></span><span style="--h: 66%"></span><span style="--h: 39%"></span><span style="--h: 76%"></span><span style="--h: 49%"></span><span style="--h: 22%"></span><span style="--h: 59%"></span><span style="--h: 32%"></span><span style="--h: 69%"></span><span style="--h: 42%"></span><span style="--h: 79%"></span><span style="--h: 52%"></span><span style="--h: 25%"></span><span style="--h: 62%"></span><span style="--h: 35%"></span><span style="--h: 72%"></span><span style="--h: 45%"></span><span style="--h: 18%"></span><span style="--h: 55%"></span><span style="--h: 28%"></span><span style="--h: 65%"></span><span style="--h: 38%"></span>
+          </div>
+          <input class="voice__seek" type="range" min="0" max="1000" value="0" step="1" aria-label="誓言 的语音播放进度" disabled>
+        </div>
+      </div>
+      
+    </div>
+  </article>
+  
+  <article class="person-card" style="--index: 8" data-filter-faction="求生|加页手记" data-filter-need="娱乐" data-filter-gender="男陪">
+    <div class="person-card__top">
+      <span class="person-card__no">N° 09</span>
+      <span class="person-card__star" aria-hidden="true">✦</span>
+      <span class="person-card__club">YvY</span>
+    </div>
+
+    
+    <a class="portrait" href="media/images/26cbfb1859794121986bb239864b750e.webp" target="_blank" rel="noopener" aria-label="查看 熊大 的展示图">
+      <img src="media/thumbs/26cbfb1859794121986bb239864b750e.webp" alt="熊大 的展示图" loading="lazy" decoding="async" fetchpriority="low">
+      <span class="portrait__view" aria-hidden="true">查看原图</span>
+    </a>
+    
+
+    <div class="person-card__body">
+      <div class="person-card__name-row">
+        <h3 class="person-card__name">熊大</h3>
+        <span class="person-card__rule" aria-hidden="true"></span>
+      </div>
+
+      <div class="tag-row">
+        
+        <span class="tag tag--rank"><span class="sr-only">段位：</span>求生三阶</span>
+        
+        
+        <span class="tag tag--service"><span class="sr-only">玩法：</span>娱乐</span>
+        
+        
+        <span class="tag tag--faction"><span class="sr-only">阵营：</span>加页</span>
+        
+      </div>
+
+      
+      <div class="voice" data-audio-url="media/audio/041f2759d079407fba07ef34d73b91d8.mp3">
+        <button class="voice__toggle" type="button" aria-label="播放 熊大 的语音介绍" aria-pressed="false">
+          <svg class="voice__icon voice__icon--play" viewbox="0 0 20 20" aria-hidden="true">
+            <path d="M7 4.4v11.2c0 .8.9 1.3 1.6.9l8.4-5.6c.6-.4.6-1.4 0-1.8L8.6 3.5C7.9 3.1 7 3.6 7 4.4Z" fill="currentColor"></path>
+          </svg>
+          <svg class="voice__icon voice__icon--pause" viewbox="0 0 20 20" aria-hidden="true">
+            <rect x="5" y="4" width="3.6" height="12" rx=".8" fill="currentColor"></rect>
+            <rect x="11.4" y="4" width="3.6" height="12" rx=".8" fill="currentColor"></rect>
+          </svg>
+        </button>
+        <div class="voice__panel">
+          <div class="voice__meta">
+            <span class="voice__title">语音介绍</span>
+            <span class="voice__time">00:00 / --:--</span>
+          </div>
+          <div class="voice__wave" aria-hidden="true">
+            <span style="--h: 29%"></span><span style="--h: 66%"></span><span style="--h: 39%"></span><span style="--h: 76%"></span><span style="--h: 49%"></span><span style="--h: 22%"></span><span style="--h: 59%"></span><span style="--h: 32%"></span><span style="--h: 69%"></span><span style="--h: 42%"></span><span style="--h: 79%"></span><span style="--h: 52%"></span><span style="--h: 25%"></span><span style="--h: 62%"></span><span style="--h: 35%"></span><span style="--h: 72%"></span><span style="--h: 45%"></span><span style="--h: 18%"></span><span style="--h: 55%"></span><span style="--h: 28%"></span><span style="--h: 65%"></span><span style="--h: 38%"></span>
+          </div>
+          <input class="voice__seek" type="range" min="0" max="1000" value="0" step="1" aria-label="熊大 的语音播放进度" disabled>
+        </div>
+      </div>
+      
+    </div>
+  </article>
+  
+  <article class="person-card" style="--index: 9" data-filter-faction="求生|加页手记" data-filter-need="娱乐" data-filter-gender="女陪">
+    <div class="person-card__top">
+      <span class="person-card__no">N° 10</span>
       <span class="person-card__star" aria-hidden="true">✦</span>
       <span class="person-card__club">YvY</span>
     </div>
@@ -1044,7 +737,420 @@
     </div>
   </article>
   
-  <article class="person-card" style="--index: 18">
+  <article class="person-card" style="--index: 10" data-filter-faction="求生|加页手记" data-filter-need="技术|娱乐" data-filter-gender="男陪|代打">
+    <div class="person-card__top">
+      <span class="person-card__no">N° 11</span>
+      <span class="person-card__star" aria-hidden="true">✦</span>
+      <span class="person-card__club">YvY</span>
+    </div>
+
+    
+    <a class="portrait" href="media/images/f1b65a2ef7954e2f8faab929dfe5db77.webp" target="_blank" rel="noopener" aria-label="查看 小麦 的展示图">
+      <img src="media/thumbs/f1b65a2ef7954e2f8faab929dfe5db77.webp" alt="小麦 的展示图" loading="lazy" decoding="async" fetchpriority="low">
+      <span class="portrait__view" aria-hidden="true">查看原图</span>
+    </a>
+    
+
+    <div class="person-card__body">
+      <div class="person-card__name-row">
+        <h3 class="person-card__name">小麦</h3>
+        <span class="person-card__rule" aria-hidden="true"></span>
+      </div>
+
+      <div class="tag-row">
+        
+        <span class="tag tag--rank"><span class="sr-only">段位：</span>五阶</span>
+        
+        
+        <span class="tag tag--service"><span class="sr-only">玩法：</span>全能</span>
+        
+        
+        <span class="tag tag--faction"><span class="sr-only">阵营：</span>求生</span>
+        
+      </div>
+
+      
+      <div class="voice" data-audio-url="media/audio/673d35243f55446da9b930553d2463ec.mp3">
+        <button class="voice__toggle" type="button" aria-label="播放 小麦 的语音介绍" aria-pressed="false">
+          <svg class="voice__icon voice__icon--play" viewbox="0 0 20 20" aria-hidden="true">
+            <path d="M7 4.4v11.2c0 .8.9 1.3 1.6.9l8.4-5.6c.6-.4.6-1.4 0-1.8L8.6 3.5C7.9 3.1 7 3.6 7 4.4Z" fill="currentColor"></path>
+          </svg>
+          <svg class="voice__icon voice__icon--pause" viewbox="0 0 20 20" aria-hidden="true">
+            <rect x="5" y="4" width="3.6" height="12" rx=".8" fill="currentColor"></rect>
+            <rect x="11.4" y="4" width="3.6" height="12" rx=".8" fill="currentColor"></rect>
+          </svg>
+        </button>
+        <div class="voice__panel">
+          <div class="voice__meta">
+            <span class="voice__title">语音介绍</span>
+            <span class="voice__time">00:00 / --:--</span>
+          </div>
+          <div class="voice__wave" aria-hidden="true">
+            <span style="--h: 29%"></span><span style="--h: 66%"></span><span style="--h: 39%"></span><span style="--h: 76%"></span><span style="--h: 49%"></span><span style="--h: 22%"></span><span style="--h: 59%"></span><span style="--h: 32%"></span><span style="--h: 69%"></span><span style="--h: 42%"></span><span style="--h: 79%"></span><span style="--h: 52%"></span><span style="--h: 25%"></span><span style="--h: 62%"></span><span style="--h: 35%"></span><span style="--h: 72%"></span><span style="--h: 45%"></span><span style="--h: 18%"></span><span style="--h: 55%"></span><span style="--h: 28%"></span><span style="--h: 65%"></span><span style="--h: 38%"></span>
+          </div>
+          <input class="voice__seek" type="range" min="0" max="1000" value="0" step="1" aria-label="小麦 的语音播放进度" disabled>
+        </div>
+      </div>
+      
+    </div>
+  </article>
+  
+  <article class="person-card" style="--index: 11" data-filter-faction="求生|加页手记" data-filter-need="娱乐" data-filter-gender="女陪">
+    <div class="person-card__top">
+      <span class="person-card__no">N° 12</span>
+      <span class="person-card__star" aria-hidden="true">✦</span>
+      <span class="person-card__club">YvY</span>
+    </div>
+
+    
+    <a class="portrait" href="media/images/2ed7000d6aa94a02b9d8c1f73f5299ac.webp" target="_blank" rel="noopener" aria-label="查看 王总 的展示图">
+      <img src="media/thumbs/2ed7000d6aa94a02b9d8c1f73f5299ac.webp" alt="王总 的展示图" loading="lazy" decoding="async" fetchpriority="low">
+      <span class="portrait__view" aria-hidden="true">查看原图</span>
+    </a>
+    
+
+    <div class="person-card__body">
+      <div class="person-card__name-row">
+        <h3 class="person-card__name">王总</h3>
+        <span class="person-card__rule" aria-hidden="true"></span>
+      </div>
+
+      <div class="tag-row">
+        
+        <span class="tag tag--rank"><span class="sr-only">段位：</span>三阶</span>
+        
+        
+        <span class="tag tag--service"><span class="sr-only">玩法：</span>娱乐</span>
+        
+        
+        <span class="tag tag--faction"><span class="sr-only">阵营：</span>求生</span>
+        
+      </div>
+
+      
+      <div class="voice" data-audio-url="media/audio/f6a41a465bde4a5daae36176db6d6f96.mp3">
+        <button class="voice__toggle" type="button" aria-label="播放 王总 的语音介绍" aria-pressed="false">
+          <svg class="voice__icon voice__icon--play" viewbox="0 0 20 20" aria-hidden="true">
+            <path d="M7 4.4v11.2c0 .8.9 1.3 1.6.9l8.4-5.6c.6-.4.6-1.4 0-1.8L8.6 3.5C7.9 3.1 7 3.6 7 4.4Z" fill="currentColor"></path>
+          </svg>
+          <svg class="voice__icon voice__icon--pause" viewbox="0 0 20 20" aria-hidden="true">
+            <rect x="5" y="4" width="3.6" height="12" rx=".8" fill="currentColor"></rect>
+            <rect x="11.4" y="4" width="3.6" height="12" rx=".8" fill="currentColor"></rect>
+          </svg>
+        </button>
+        <div class="voice__panel">
+          <div class="voice__meta">
+            <span class="voice__title">语音介绍</span>
+            <span class="voice__time">00:00 / --:--</span>
+          </div>
+          <div class="voice__wave" aria-hidden="true">
+            <span style="--h: 29%"></span><span style="--h: 66%"></span><span style="--h: 39%"></span><span style="--h: 76%"></span><span style="--h: 49%"></span><span style="--h: 22%"></span><span style="--h: 59%"></span><span style="--h: 32%"></span><span style="--h: 69%"></span><span style="--h: 42%"></span><span style="--h: 79%"></span><span style="--h: 52%"></span><span style="--h: 25%"></span><span style="--h: 62%"></span><span style="--h: 35%"></span><span style="--h: 72%"></span><span style="--h: 45%"></span><span style="--h: 18%"></span><span style="--h: 55%"></span><span style="--h: 28%"></span><span style="--h: 65%"></span><span style="--h: 38%"></span>
+          </div>
+          <input class="voice__seek" type="range" min="0" max="1000" value="0" step="1" aria-label="王总 的语音播放进度" disabled>
+        </div>
+      </div>
+      
+    </div>
+  </article>
+  
+  <article class="person-card" style="--index: 12" data-filter-faction="求生" data-filter-need="技术" data-filter-gender="男陪|代打">
+    <div class="person-card__top">
+      <span class="person-card__no">N° 13</span>
+      <span class="person-card__star" aria-hidden="true">✦</span>
+      <span class="person-card__club">YvY</span>
+    </div>
+
+    
+    <a class="portrait" href="media/images/3d47e9ec5e84451d99e1acae5fc791d0.webp" target="_blank" rel="noopener" aria-label="查看 在睡觉 的展示图">
+      <img src="media/thumbs/3d47e9ec5e84451d99e1acae5fc791d0.webp" alt="在睡觉 的展示图" loading="lazy" decoding="async" fetchpriority="low">
+      <span class="portrait__view" aria-hidden="true">查看原图</span>
+    </a>
+    
+
+    <div class="person-card__body">
+      <div class="person-card__name-row">
+        <h3 class="person-card__name">在睡觉</h3>
+        <span class="person-card__rule" aria-hidden="true"></span>
+      </div>
+
+      <div class="tag-row">
+        
+        <span class="tag tag--rank"><span class="sr-only">段位：</span>历巅 S小说 S调酒</span>
+        
+        
+        <span class="tag tag--service"><span class="sr-only">玩法：</span>技术</span>
+        
+        
+        <span class="tag tag--faction"><span class="sr-only">阵营：</span>求生</span>
+        
+      </div>
+
+      
+      <div class="voice voice--empty">
+        <span class="voice__empty-icon" aria-hidden="true">♪</span>
+        <span>语音介绍 · 待上传</span>
+      </div>
+      
+    </div>
+  </article>
+  
+  <article class="person-card" style="--index: 13" data-filter-faction="求生|加页手记" data-filter-need="技术|娱乐" data-filter-gender="女陪">
+    <div class="person-card__top">
+      <span class="person-card__no">N° 14</span>
+      <span class="person-card__star" aria-hidden="true">✦</span>
+      <span class="person-card__club">YvY</span>
+    </div>
+
+    
+    <a class="portrait" href="media/images/00a8d9e7747645718452c98157466c5d.webp" target="_blank" rel="noopener" aria-label="查看 弈 的展示图">
+      <img src="media/thumbs/00a8d9e7747645718452c98157466c5d.webp" alt="弈 的展示图" loading="lazy" decoding="async" fetchpriority="low">
+      <span class="portrait__view" aria-hidden="true">查看原图</span>
+    </a>
+    
+
+    <div class="person-card__body">
+      <div class="person-card__name-row">
+        <h3 class="person-card__name">弈</h3>
+        <span class="person-card__rule" aria-hidden="true"></span>
+      </div>
+
+      <div class="tag-row">
+        
+        <span class="tag tag--rank"><span class="sr-only">段位：</span>五阶</span>
+        
+        
+        <span class="tag tag--service"><span class="sr-only">玩法：</span>陪玩</span>
+        
+        
+        <span class="tag tag--faction"><span class="sr-only">阵营：</span>加页</span>
+        
+      </div>
+
+      
+      <div class="voice" data-audio-url="media/audio/76dc0693b9614acb8901cb601bf68a4c.mp3">
+        <button class="voice__toggle" type="button" aria-label="播放 弈 的语音介绍" aria-pressed="false">
+          <svg class="voice__icon voice__icon--play" viewbox="0 0 20 20" aria-hidden="true">
+            <path d="M7 4.4v11.2c0 .8.9 1.3 1.6.9l8.4-5.6c.6-.4.6-1.4 0-1.8L8.6 3.5C7.9 3.1 7 3.6 7 4.4Z" fill="currentColor"></path>
+          </svg>
+          <svg class="voice__icon voice__icon--pause" viewbox="0 0 20 20" aria-hidden="true">
+            <rect x="5" y="4" width="3.6" height="12" rx=".8" fill="currentColor"></rect>
+            <rect x="11.4" y="4" width="3.6" height="12" rx=".8" fill="currentColor"></rect>
+          </svg>
+        </button>
+        <div class="voice__panel">
+          <div class="voice__meta">
+            <span class="voice__title">语音介绍</span>
+            <span class="voice__time">00:00 / --:--</span>
+          </div>
+          <div class="voice__wave" aria-hidden="true">
+            <span style="--h: 29%"></span><span style="--h: 66%"></span><span style="--h: 39%"></span><span style="--h: 76%"></span><span style="--h: 49%"></span><span style="--h: 22%"></span><span style="--h: 59%"></span><span style="--h: 32%"></span><span style="--h: 69%"></span><span style="--h: 42%"></span><span style="--h: 79%"></span><span style="--h: 52%"></span><span style="--h: 25%"></span><span style="--h: 62%"></span><span style="--h: 35%"></span><span style="--h: 72%"></span><span style="--h: 45%"></span><span style="--h: 18%"></span><span style="--h: 55%"></span><span style="--h: 28%"></span><span style="--h: 65%"></span><span style="--h: 38%"></span>
+          </div>
+          <input class="voice__seek" type="range" min="0" max="1000" value="0" step="1" aria-label="弈 的语音播放进度" disabled>
+        </div>
+      </div>
+      
+    </div>
+  </article>
+  
+  <article class="person-card" style="--index: 14" data-filter-faction="求生|加页手记" data-filter-need="娱乐" data-filter-gender="女陪">
+    <div class="person-card__top">
+      <span class="person-card__no">N° 15</span>
+      <span class="person-card__star" aria-hidden="true">✦</span>
+      <span class="person-card__club">YvY</span>
+    </div>
+
+    
+    <a class="portrait" href="media/images/a1a84745a82843809c2f8e5634bf6faa.webp" target="_blank" rel="noopener" aria-label="查看 衬衫 的展示图">
+      <img src="media/thumbs/a1a84745a82843809c2f8e5634bf6faa.webp" alt="衬衫 的展示图" loading="lazy" decoding="async" fetchpriority="low">
+      <span class="portrait__view" aria-hidden="true">查看原图</span>
+    </a>
+    
+
+    <div class="person-card__body">
+      <div class="person-card__name-row">
+        <h3 class="person-card__name">衬衫</h3>
+        <span class="person-card__rule" aria-hidden="true"></span>
+      </div>
+
+      <div class="tag-row">
+        
+        <span class="tag tag--rank"><span class="sr-only">段位：</span>五阶</span>
+        
+        
+        <span class="tag tag--service"><span class="sr-only">玩法：</span>娱乐</span>
+        
+        
+        <span class="tag tag--faction"><span class="sr-only">阵营：</span>求生 加页</span>
+        
+      </div>
+
+      
+      <div class="voice voice--empty">
+        <span class="voice__empty-icon" aria-hidden="true">♪</span>
+        <span>语音介绍 · 待上传</span>
+      </div>
+      
+    </div>
+  </article>
+  
+  <article class="person-card" style="--index: 15" data-filter-faction="求生" data-filter-need="技术" data-filter-gender="男陪|代打">
+    <div class="person-card__top">
+      <span class="person-card__no">N° 16</span>
+      <span class="person-card__star" aria-hidden="true">✦</span>
+      <span class="person-card__club">YvY</span>
+    </div>
+
+    
+    <a class="portrait" href="media/images/b030a3c450654d93bcd4f6581006eb0c.webp" target="_blank" rel="noopener" aria-label="查看 U 的展示图">
+      <img src="media/thumbs/b030a3c450654d93bcd4f6581006eb0c.webp" alt="U 的展示图" loading="lazy" decoding="async" fetchpriority="low">
+      <span class="portrait__view" aria-hidden="true">查看原图</span>
+    </a>
+    
+
+    <div class="person-card__body">
+      <div class="person-card__name-row">
+        <h3 class="person-card__name">U</h3>
+        <span class="person-card__rule" aria-hidden="true"></span>
+      </div>
+
+      <div class="tag-row">
+        
+        <span class="tag tag--rank"><span class="sr-only">段位：</span>六阶</span>
+        
+        
+        <span class="tag tag--service"><span class="sr-only">玩法：</span>技术</span>
+        
+        
+        <span class="tag tag--faction"><span class="sr-only">阵营：</span>求生</span>
+        
+      </div>
+
+      
+      <div class="voice" data-audio-url="media/audio/42e03c8466154a7696fc30fabf8ea593.mp3">
+        <button class="voice__toggle" type="button" aria-label="播放 U 的语音介绍" aria-pressed="false">
+          <svg class="voice__icon voice__icon--play" viewbox="0 0 20 20" aria-hidden="true">
+            <path d="M7 4.4v11.2c0 .8.9 1.3 1.6.9l8.4-5.6c.6-.4.6-1.4 0-1.8L8.6 3.5C7.9 3.1 7 3.6 7 4.4Z" fill="currentColor"></path>
+          </svg>
+          <svg class="voice__icon voice__icon--pause" viewbox="0 0 20 20" aria-hidden="true">
+            <rect x="5" y="4" width="3.6" height="12" rx=".8" fill="currentColor"></rect>
+            <rect x="11.4" y="4" width="3.6" height="12" rx=".8" fill="currentColor"></rect>
+          </svg>
+        </button>
+        <div class="voice__panel">
+          <div class="voice__meta">
+            <span class="voice__title">语音介绍</span>
+            <span class="voice__time">00:00 / --:--</span>
+          </div>
+          <div class="voice__wave" aria-hidden="true">
+            <span style="--h: 29%"></span><span style="--h: 66%"></span><span style="--h: 39%"></span><span style="--h: 76%"></span><span style="--h: 49%"></span><span style="--h: 22%"></span><span style="--h: 59%"></span><span style="--h: 32%"></span><span style="--h: 69%"></span><span style="--h: 42%"></span><span style="--h: 79%"></span><span style="--h: 52%"></span><span style="--h: 25%"></span><span style="--h: 62%"></span><span style="--h: 35%"></span><span style="--h: 72%"></span><span style="--h: 45%"></span><span style="--h: 18%"></span><span style="--h: 55%"></span><span style="--h: 28%"></span><span style="--h: 65%"></span><span style="--h: 38%"></span>
+          </div>
+          <input class="voice__seek" type="range" min="0" max="1000" value="0" step="1" aria-label="U 的语音播放进度" disabled>
+        </div>
+      </div>
+      
+    </div>
+  </article>
+  
+  <article class="person-card" style="--index: 16" data-filter-faction="求生" data-filter-need="娱乐" data-filter-gender="男陪">
+    <div class="person-card__top">
+      <span class="person-card__no">N° 17</span>
+      <span class="person-card__star" aria-hidden="true">✦</span>
+      <span class="person-card__club">YvY</span>
+    </div>
+
+    
+    <a class="portrait" href="media/images/356d3c26e0ab46f9aea2af728248bc37.webp" target="_blank" rel="noopener" aria-label="查看 骁 的展示图">
+      <img src="media/thumbs/356d3c26e0ab46f9aea2af728248bc37.webp" alt="骁 的展示图" loading="lazy" decoding="async" fetchpriority="low">
+      <span class="portrait__view" aria-hidden="true">查看原图</span>
+    </a>
+    
+
+    <div class="person-card__body">
+      <div class="person-card__name-row">
+        <h3 class="person-card__name">骁</h3>
+        <span class="person-card__rule" aria-hidden="true"></span>
+      </div>
+
+      <div class="tag-row">
+        
+        <span class="tag tag--rank"><span class="sr-only">段位：</span>三阶</span>
+        
+        
+        <span class="tag tag--service"><span class="sr-only">玩法：</span>娱乐</span>
+        
+        
+        <span class="tag tag--faction"><span class="sr-only">阵营：</span>求生</span>
+        
+      </div>
+
+      
+      <div class="voice" data-audio-url="media/audio/4fc149647eac4d1eb22a1051b5844a19.mp3">
+        <button class="voice__toggle" type="button" aria-label="播放 骁 的语音介绍" aria-pressed="false">
+          <svg class="voice__icon voice__icon--play" viewbox="0 0 20 20" aria-hidden="true">
+            <path d="M7 4.4v11.2c0 .8.9 1.3 1.6.9l8.4-5.6c.6-.4.6-1.4 0-1.8L8.6 3.5C7.9 3.1 7 3.6 7 4.4Z" fill="currentColor"></path>
+          </svg>
+          <svg class="voice__icon voice__icon--pause" viewbox="0 0 20 20" aria-hidden="true">
+            <rect x="5" y="4" width="3.6" height="12" rx=".8" fill="currentColor"></rect>
+            <rect x="11.4" y="4" width="3.6" height="12" rx=".8" fill="currentColor"></rect>
+          </svg>
+        </button>
+        <div class="voice__panel">
+          <div class="voice__meta">
+            <span class="voice__title">语音介绍</span>
+            <span class="voice__time">00:00 / --:--</span>
+          </div>
+          <div class="voice__wave" aria-hidden="true">
+            <span style="--h: 29%"></span><span style="--h: 66%"></span><span style="--h: 39%"></span><span style="--h: 76%"></span><span style="--h: 49%"></span><span style="--h: 22%"></span><span style="--h: 59%"></span><span style="--h: 32%"></span><span style="--h: 69%"></span><span style="--h: 42%"></span><span style="--h: 79%"></span><span style="--h: 52%"></span><span style="--h: 25%"></span><span style="--h: 62%"></span><span style="--h: 35%"></span><span style="--h: 72%"></span><span style="--h: 45%"></span><span style="--h: 18%"></span><span style="--h: 55%"></span><span style="--h: 28%"></span><span style="--h: 65%"></span><span style="--h: 38%"></span>
+          </div>
+          <input class="voice__seek" type="range" min="0" max="1000" value="0" step="1" aria-label="骁 的语音播放进度" disabled>
+        </div>
+      </div>
+      
+    </div>
+  </article>
+  
+  <article class="person-card" style="--index: 17" data-filter-faction="求生" data-filter-need="娱乐" data-filter-gender="男陪">
+    <div class="person-card__top">
+      <span class="person-card__no">N° 18</span>
+      <span class="person-card__star" aria-hidden="true">✦</span>
+      <span class="person-card__club">YvY</span>
+    </div>
+
+    
+    <a class="portrait" href="media/images/dfd46380890041dc949303aad5350209.webp" target="_blank" rel="noopener" aria-label="查看 王文王 的展示图">
+      <img src="media/thumbs/dfd46380890041dc949303aad5350209.webp" alt="王文王 的展示图" loading="lazy" decoding="async" fetchpriority="low">
+      <span class="portrait__view" aria-hidden="true">查看原图</span>
+    </a>
+    
+
+    <div class="person-card__body">
+      <div class="person-card__name-row">
+        <h3 class="person-card__name">王文王</h3>
+        <span class="person-card__rule" aria-hidden="true"></span>
+      </div>
+
+      <div class="tag-row">
+        
+        <span class="tag tag--rank"><span class="sr-only">段位：</span>五阶</span>
+        
+        
+        <span class="tag tag--service"><span class="sr-only">玩法：</span>娱乐</span>
+        
+        
+        <span class="tag tag--faction"><span class="sr-only">阵营：</span>求生</span>
+        
+      </div>
+
+      
+      <div class="voice voice--empty">
+        <span class="voice__empty-icon" aria-hidden="true">♪</span>
+        <span>语音介绍 · 待上传</span>
+      </div>
+      
+    </div>
+  </article>
+  
+  <article class="person-card" style="--index: 18" data-filter-faction="求生|加页手记" data-filter-need="娱乐" data-filter-gender="女陪">
     <div class="person-card__top">
       <span class="person-card__no">N° 19</span>
       <span class="person-card__star" aria-hidden="true">✦</span>
@@ -1102,7 +1208,7 @@
     </div>
   </article>
   
-  <article class="person-card" style="--index: 19">
+  <article class="person-card" style="--index: 19" data-filter-faction="求生" data-filter-need="娱乐" data-filter-gender="女陪">
     <div class="person-card__top">
       <span class="person-card__no">N° 20</span>
       <span class="person-card__star" aria-hidden="true">✦</span>
@@ -1110,15 +1216,56 @@
     </div>
 
     
-    <a class="portrait" href="media/images/2d179c58f75d4a73b8e4aefdf5f8cfbb.webp" target="_blank" rel="noopener" aria-label="查看 池沅 的展示图">
-      <img src="media/thumbs/2d179c58f75d4a73b8e4aefdf5f8cfbb.webp" alt="池沅 的展示图" loading="lazy" decoding="async" fetchpriority="low">
+    <a class="portrait" href="media/images/362bf9d9ba06432dab60457e8988918a.webp" target="_blank" rel="noopener" aria-label="查看 鱼 的展示图">
+      <img src="media/thumbs/362bf9d9ba06432dab60457e8988918a.webp" alt="鱼 的展示图" loading="lazy" decoding="async" fetchpriority="low">
       <span class="portrait__view" aria-hidden="true">查看原图</span>
     </a>
     
 
     <div class="person-card__body">
       <div class="person-card__name-row">
-        <h3 class="person-card__name">池沅</h3>
+        <h3 class="person-card__name">鱼</h3>
+        <span class="person-card__rule" aria-hidden="true"></span>
+      </div>
+
+      <div class="tag-row">
+        
+        <span class="tag tag--rank"><span class="sr-only">段位：</span>四阶</span>
+        
+        
+        <span class="tag tag--service"><span class="sr-only">玩法：</span>娱乐</span>
+        
+        
+        <span class="tag tag--faction"><span class="sr-only">阵营：</span>求生</span>
+        
+      </div>
+
+      
+      <div class="voice voice--empty">
+        <span class="voice__empty-icon" aria-hidden="true">♪</span>
+        <span>语音介绍 · 待上传</span>
+      </div>
+      
+    </div>
+  </article>
+  
+  <article class="person-card" style="--index: 20" data-filter-faction="求生|加页手记" data-filter-need="技术|娱乐" data-filter-gender="女陪">
+    <div class="person-card__top">
+      <span class="person-card__no">N° 21</span>
+      <span class="person-card__star" aria-hidden="true">✦</span>
+      <span class="person-card__club">YvY</span>
+    </div>
+
+    
+    <a class="portrait" href="media/images/b1cbcb88b4244dd1ad9e6d9cb7f2519d.webp" target="_blank" rel="noopener" aria-label="查看 Fsyy 的展示图">
+      <img src="media/thumbs/b1cbcb88b4244dd1ad9e6d9cb7f2519d.webp" alt="Fsyy 的展示图" loading="lazy" decoding="async" fetchpriority="low">
+      <span class="portrait__view" aria-hidden="true">查看原图</span>
+    </a>
+    
+
+    <div class="person-card__body">
+      <div class="person-card__name-row">
+        <h3 class="person-card__name">Fsyy</h3>
         <span class="person-card__rule" aria-hidden="true"></span>
       </div>
 
@@ -1127,98 +1274,23 @@
         <span class="tag tag--rank"><span class="sr-only">段位：</span>六阶</span>
         
         
-        <span class="tag tag--service"><span class="sr-only">玩法：</span>技术 加页陪</span>
-        
-        
-        <span class="tag tag--faction"><span class="sr-only">阵营：</span>求生</span>
-        
-      </div>
-
-      
-      <div class="voice" data-audio-url="media/audio/88e6ab6d99174b178785174d57ce306a.mp3">
-        <button class="voice__toggle" type="button" aria-label="播放 池沅 的语音介绍" aria-pressed="false">
-          <svg class="voice__icon voice__icon--play" viewbox="0 0 20 20" aria-hidden="true">
-            <path d="M7 4.4v11.2c0 .8.9 1.3 1.6.9l8.4-5.6c.6-.4.6-1.4 0-1.8L8.6 3.5C7.9 3.1 7 3.6 7 4.4Z" fill="currentColor"></path>
-          </svg>
-          <svg class="voice__icon voice__icon--pause" viewbox="0 0 20 20" aria-hidden="true">
-            <rect x="5" y="4" width="3.6" height="12" rx=".8" fill="currentColor"></rect>
-            <rect x="11.4" y="4" width="3.6" height="12" rx=".8" fill="currentColor"></rect>
-          </svg>
-        </button>
-        <div class="voice__panel">
-          <div class="voice__meta">
-            <span class="voice__title">语音介绍</span>
-            <span class="voice__time">00:00 / --:--</span>
-          </div>
-          <div class="voice__wave" aria-hidden="true">
-            <span style="--h: 29%"></span><span style="--h: 66%"></span><span style="--h: 39%"></span><span style="--h: 76%"></span><span style="--h: 49%"></span><span style="--h: 22%"></span><span style="--h: 59%"></span><span style="--h: 32%"></span><span style="--h: 69%"></span><span style="--h: 42%"></span><span style="--h: 79%"></span><span style="--h: 52%"></span><span style="--h: 25%"></span><span style="--h: 62%"></span><span style="--h: 35%"></span><span style="--h: 72%"></span><span style="--h: 45%"></span><span style="--h: 18%"></span><span style="--h: 55%"></span><span style="--h: 28%"></span><span style="--h: 65%"></span><span style="--h: 38%"></span>
-          </div>
-          <input class="voice__seek" type="range" min="0" max="1000" value="0" step="1" aria-label="池沅 的语音播放进度" disabled>
-        </div>
-      </div>
-      
-    </div>
-  </article>
-  
-  <article class="person-card" style="--index: 20">
-    <div class="person-card__top">
-      <span class="person-card__no">N° 21</span>
-      <span class="person-card__star" aria-hidden="true">✦</span>
-      <span class="person-card__club">YvY</span>
-    </div>
-
-    
-    <a class="portrait" href="media/images/bcc9eb07dca4464a81c04549f2fe64ef.webp" target="_blank" rel="noopener" aria-label="查看 念恨 的展示图">
-      <img src="media/thumbs/bcc9eb07dca4464a81c04549f2fe64ef.webp" alt="念恨 的展示图" loading="lazy" decoding="async" fetchpriority="low">
-      <span class="portrait__view" aria-hidden="true">查看原图</span>
-    </a>
-    
-
-    <div class="person-card__body">
-      <div class="person-card__name-row">
-        <h3 class="person-card__name">念恨</h3>
-        <span class="person-card__rule" aria-hidden="true"></span>
-      </div>
-
-      <div class="tag-row">
-        
-        <span class="tag tag--rank"><span class="sr-only">段位：</span>五阶</span>
-        
-        
         <span class="tag tag--service"><span class="sr-only">玩法：</span>娱乐</span>
         
         
-        <span class="tag tag--faction"><span class="sr-only">阵营：</span>加页</span>
+        <span class="tag tag--faction"><span class="sr-only">阵营：</span>求生 加页</span>
         
       </div>
 
       
-      <div class="voice" data-audio-url="media/audio/e670d89f81b344e0b3f77c964338f664.mp3">
-        <button class="voice__toggle" type="button" aria-label="播放 念恨 的语音介绍" aria-pressed="false">
-          <svg class="voice__icon voice__icon--play" viewbox="0 0 20 20" aria-hidden="true">
-            <path d="M7 4.4v11.2c0 .8.9 1.3 1.6.9l8.4-5.6c.6-.4.6-1.4 0-1.8L8.6 3.5C7.9 3.1 7 3.6 7 4.4Z" fill="currentColor"></path>
-          </svg>
-          <svg class="voice__icon voice__icon--pause" viewbox="0 0 20 20" aria-hidden="true">
-            <rect x="5" y="4" width="3.6" height="12" rx=".8" fill="currentColor"></rect>
-            <rect x="11.4" y="4" width="3.6" height="12" rx=".8" fill="currentColor"></rect>
-          </svg>
-        </button>
-        <div class="voice__panel">
-          <div class="voice__meta">
-            <span class="voice__title">语音介绍</span>
-            <span class="voice__time">00:00 / --:--</span>
-          </div>
-          <div class="voice__wave" aria-hidden="true">
-            <span style="--h: 29%"></span><span style="--h: 66%"></span><span style="--h: 39%"></span><span style="--h: 76%"></span><span style="--h: 49%"></span><span style="--h: 22%"></span><span style="--h: 59%"></span><span style="--h: 32%"></span><span style="--h: 69%"></span><span style="--h: 42%"></span><span style="--h: 79%"></span><span style="--h: 52%"></span><span style="--h: 25%"></span><span style="--h: 62%"></span><span style="--h: 35%"></span><span style="--h: 72%"></span><span style="--h: 45%"></span><span style="--h: 18%"></span><span style="--h: 55%"></span><span style="--h: 28%"></span><span style="--h: 65%"></span><span style="--h: 38%"></span>
-          </div>
-          <input class="voice__seek" type="range" min="0" max="1000" value="0" step="1" aria-label="念恨 的语音播放进度" disabled>
-        </div>
+      <div class="voice voice--empty">
+        <span class="voice__empty-icon" aria-hidden="true">♪</span>
+        <span>语音介绍 · 待上传</span>
       </div>
       
     </div>
   </article>
   
-  <article class="person-card" style="--index: 21">
+  <article class="person-card" style="--index: 21" data-filter-faction="监管|求生|加页手记" data-filter-need="娱乐" data-filter-gender="女陪">
     <div class="person-card__top">
       <span class="person-card__no">N° 22</span>
       <span class="person-card__star" aria-hidden="true">✦</span>
@@ -1276,9 +1348,190 @@
     </div>
   </article>
   
-  <article class="person-card" style="--index: 22">
+  <article class="person-card" style="--index: 22" data-filter-faction="求生|加页手记" data-filter-need="娱乐" data-filter-gender="女陪">
     <div class="person-card__top">
       <span class="person-card__no">N° 23</span>
+      <span class="person-card__star" aria-hidden="true">✦</span>
+      <span class="person-card__club">YvY</span>
+    </div>
+
+    
+    <a class="portrait" href="media/images/95802a8dd970408b8dfb42140323e9fc.webp" target="_blank" rel="noopener" aria-label="查看 Mohi 的展示图">
+      <img src="media/thumbs/95802a8dd970408b8dfb42140323e9fc.webp" alt="Mohi 的展示图" loading="lazy" decoding="async" fetchpriority="low">
+      <span class="portrait__view" aria-hidden="true">查看原图</span>
+    </a>
+    
+
+    <div class="person-card__body">
+      <div class="person-card__name-row">
+        <h3 class="person-card__name">Mohi</h3>
+        <span class="person-card__rule" aria-hidden="true"></span>
+      </div>
+
+      <div class="tag-row">
+        
+        <span class="tag tag--rank"><span class="sr-only">段位：</span>四阶</span>
+        
+        
+        <span class="tag tag--service"><span class="sr-only">玩法：</span>娱乐</span>
+        
+        
+        <span class="tag tag--faction"><span class="sr-only">阵营：</span>求生 加页</span>
+        
+      </div>
+
+      
+      <div class="voice voice--empty">
+        <span class="voice__empty-icon" aria-hidden="true">♪</span>
+        <span>语音介绍 · 待上传</span>
+      </div>
+      
+    </div>
+  </article>
+  
+  <article class="person-card" style="--index: 23" data-filter-faction="求生|加页手记" data-filter-need="技术|娱乐" data-filter-gender="女陪">
+    <div class="person-card__top">
+      <span class="person-card__no">N° 24</span>
+      <span class="person-card__star" aria-hidden="true">✦</span>
+      <span class="person-card__club">YvY</span>
+    </div>
+
+    
+    <a class="portrait" href="media/images/2100f0a3bf3f4a13a0abc0b45c9e975d.webp" target="_blank" rel="noopener" aria-label="查看 鉴借 的展示图">
+      <img src="media/thumbs/2100f0a3bf3f4a13a0abc0b45c9e975d.webp" alt="鉴借 的展示图" loading="lazy" decoding="async" fetchpriority="low">
+      <span class="portrait__view" aria-hidden="true">查看原图</span>
+    </a>
+    
+
+    <div class="person-card__body">
+      <div class="person-card__name-row">
+        <h3 class="person-card__name">鉴借</h3>
+        <span class="person-card__rule" aria-hidden="true"></span>
+      </div>
+
+      <div class="tag-row">
+        
+        <span class="tag tag--rank"><span class="sr-only">段位：</span>加页六阶 排位五阶</span>
+        
+        
+        <span class="tag tag--service"><span class="sr-only">玩法：</span>陪玩</span>
+        
+        
+        <span class="tag tag--faction"><span class="sr-only">阵营：</span>求生</span>
+        
+      </div>
+
+      
+      <div class="voice" data-audio-url="media/audio/8178b6a5722f46b7b68d03312db44edf.mp3">
+        <button class="voice__toggle" type="button" aria-label="播放 鉴借 的语音介绍" aria-pressed="false">
+          <svg class="voice__icon voice__icon--play" viewbox="0 0 20 20" aria-hidden="true">
+            <path d="M7 4.4v11.2c0 .8.9 1.3 1.6.9l8.4-5.6c.6-.4.6-1.4 0-1.8L8.6 3.5C7.9 3.1 7 3.6 7 4.4Z" fill="currentColor"></path>
+          </svg>
+          <svg class="voice__icon voice__icon--pause" viewbox="0 0 20 20" aria-hidden="true">
+            <rect x="5" y="4" width="3.6" height="12" rx=".8" fill="currentColor"></rect>
+            <rect x="11.4" y="4" width="3.6" height="12" rx=".8" fill="currentColor"></rect>
+          </svg>
+        </button>
+        <div class="voice__panel">
+          <div class="voice__meta">
+            <span class="voice__title">语音介绍</span>
+            <span class="voice__time">00:00 / --:--</span>
+          </div>
+          <div class="voice__wave" aria-hidden="true">
+            <span style="--h: 29%"></span><span style="--h: 66%"></span><span style="--h: 39%"></span><span style="--h: 76%"></span><span style="--h: 49%"></span><span style="--h: 22%"></span><span style="--h: 59%"></span><span style="--h: 32%"></span><span style="--h: 69%"></span><span style="--h: 42%"></span><span style="--h: 79%"></span><span style="--h: 52%"></span><span style="--h: 25%"></span><span style="--h: 62%"></span><span style="--h: 35%"></span><span style="--h: 72%"></span><span style="--h: 45%"></span><span style="--h: 18%"></span><span style="--h: 55%"></span><span style="--h: 28%"></span><span style="--h: 65%"></span><span style="--h: 38%"></span>
+          </div>
+          <input class="voice__seek" type="range" min="0" max="1000" value="0" step="1" aria-label="鉴借 的语音播放进度" disabled>
+        </div>
+      </div>
+      
+    </div>
+  </article>
+  
+  <article class="person-card" style="--index: 24" data-filter-faction="求生|加页手记" data-filter-need="技术" data-filter-gender="男陪|代打">
+    <div class="person-card__top">
+      <span class="person-card__no">N° 25</span>
+      <span class="person-card__star" aria-hidden="true">✦</span>
+      <span class="person-card__club">YvY</span>
+    </div>
+
+    
+    <a class="portrait" href="media/images/753d002f3ebf4fe2bb765f1da6034733.webp" target="_blank" rel="noopener" aria-label="查看 心安 的展示图">
+      <img src="media/thumbs/753d002f3ebf4fe2bb765f1da6034733.webp" alt="心安 的展示图" loading="lazy" decoding="async" fetchpriority="low">
+      <span class="portrait__view" aria-hidden="true">查看原图</span>
+    </a>
+    
+
+    <div class="person-card__body">
+      <div class="person-card__name-row">
+        <h3 class="person-card__name">心安</h3>
+        <span class="person-card__rule" aria-hidden="true"></span>
+      </div>
+
+      <div class="tag-row">
+        
+        <span class="tag tag--rank"><span class="sr-only">段位：</span>求生巅七107星</span>
+        
+        
+        <span class="tag tag--service"><span class="sr-only">玩法：</span>技术</span>
+        
+        
+        <span class="tag tag--faction"><span class="sr-only">阵营：</span>加页七阶</span>
+        
+      </div>
+
+      
+      <div class="voice voice--empty">
+        <span class="voice__empty-icon" aria-hidden="true">♪</span>
+        <span>语音介绍 · 待上传</span>
+      </div>
+      
+    </div>
+  </article>
+  
+  <article class="person-card" style="--index: 25" data-filter-faction="求生|加页手记" data-filter-need="娱乐" data-filter-gender="女陪">
+    <div class="person-card__top">
+      <span class="person-card__no">N° 26</span>
+      <span class="person-card__star" aria-hidden="true">✦</span>
+      <span class="person-card__club">YvY</span>
+    </div>
+
+    
+    <a class="portrait" href="media/images/f7ecb45a4a8c4a18bf504764b793b97a.webp" target="_blank" rel="noopener" aria-label="查看 冬天会周而复始 的展示图">
+      <img src="media/thumbs/f7ecb45a4a8c4a18bf504764b793b97a.webp" alt="冬天会周而复始 的展示图" loading="lazy" decoding="async" fetchpriority="low">
+      <span class="portrait__view" aria-hidden="true">查看原图</span>
+    </a>
+    
+
+    <div class="person-card__body">
+      <div class="person-card__name-row">
+        <h3 class="person-card__name">冬天会周而复始</h3>
+        <span class="person-card__rule" aria-hidden="true"></span>
+      </div>
+
+      <div class="tag-row">
+        
+        <span class="tag tag--rank"><span class="sr-only">段位：</span>三阶</span>
+        
+        
+        <span class="tag tag--service"><span class="sr-only">玩法：</span>娱乐</span>
+        
+        
+        <span class="tag tag--faction"><span class="sr-only">阵营：</span>求生 加页</span>
+        
+      </div>
+
+      
+      <div class="voice voice--empty">
+        <span class="voice__empty-icon" aria-hidden="true">♪</span>
+        <span>语音介绍 · 待上传</span>
+      </div>
+      
+    </div>
+  </article>
+  
+  <article class="person-card" style="--index: 26" data-filter-faction="求生|加页手记" data-filter-need="娱乐" data-filter-gender="女陪">
+    <div class="person-card__top">
+      <span class="person-card__no">N° 27</span>
       <span class="person-card__star" aria-hidden="true">✦</span>
       <span class="person-card__club">YvY</span>
     </div>
@@ -1334,188 +1587,7 @@
     </div>
   </article>
   
-  <article class="person-card" style="--index: 23">
-    <div class="person-card__top">
-      <span class="person-card__no">N° 24</span>
-      <span class="person-card__star" aria-hidden="true">✦</span>
-      <span class="person-card__club">YvY</span>
-    </div>
-
-    
-    <a class="portrait" href="media/images/f1b65a2ef7954e2f8faab929dfe5db77.webp" target="_blank" rel="noopener" aria-label="查看 小麦 的展示图">
-      <img src="media/thumbs/f1b65a2ef7954e2f8faab929dfe5db77.webp" alt="小麦 的展示图" loading="lazy" decoding="async" fetchpriority="low">
-      <span class="portrait__view" aria-hidden="true">查看原图</span>
-    </a>
-    
-
-    <div class="person-card__body">
-      <div class="person-card__name-row">
-        <h3 class="person-card__name">小麦</h3>
-        <span class="person-card__rule" aria-hidden="true"></span>
-      </div>
-
-      <div class="tag-row">
-        
-        <span class="tag tag--rank"><span class="sr-only">段位：</span>五阶</span>
-        
-        
-        <span class="tag tag--service"><span class="sr-only">玩法：</span>全能</span>
-        
-        
-        <span class="tag tag--faction"><span class="sr-only">阵营：</span>求生</span>
-        
-      </div>
-
-      
-      <div class="voice" data-audio-url="media/audio/673d35243f55446da9b930553d2463ec.mp3">
-        <button class="voice__toggle" type="button" aria-label="播放 小麦 的语音介绍" aria-pressed="false">
-          <svg class="voice__icon voice__icon--play" viewbox="0 0 20 20" aria-hidden="true">
-            <path d="M7 4.4v11.2c0 .8.9 1.3 1.6.9l8.4-5.6c.6-.4.6-1.4 0-1.8L8.6 3.5C7.9 3.1 7 3.6 7 4.4Z" fill="currentColor"></path>
-          </svg>
-          <svg class="voice__icon voice__icon--pause" viewbox="0 0 20 20" aria-hidden="true">
-            <rect x="5" y="4" width="3.6" height="12" rx=".8" fill="currentColor"></rect>
-            <rect x="11.4" y="4" width="3.6" height="12" rx=".8" fill="currentColor"></rect>
-          </svg>
-        </button>
-        <div class="voice__panel">
-          <div class="voice__meta">
-            <span class="voice__title">语音介绍</span>
-            <span class="voice__time">00:00 / --:--</span>
-          </div>
-          <div class="voice__wave" aria-hidden="true">
-            <span style="--h: 29%"></span><span style="--h: 66%"></span><span style="--h: 39%"></span><span style="--h: 76%"></span><span style="--h: 49%"></span><span style="--h: 22%"></span><span style="--h: 59%"></span><span style="--h: 32%"></span><span style="--h: 69%"></span><span style="--h: 42%"></span><span style="--h: 79%"></span><span style="--h: 52%"></span><span style="--h: 25%"></span><span style="--h: 62%"></span><span style="--h: 35%"></span><span style="--h: 72%"></span><span style="--h: 45%"></span><span style="--h: 18%"></span><span style="--h: 55%"></span><span style="--h: 28%"></span><span style="--h: 65%"></span><span style="--h: 38%"></span>
-          </div>
-          <input class="voice__seek" type="range" min="0" max="1000" value="0" step="1" aria-label="小麦 的语音播放进度" disabled>
-        </div>
-      </div>
-      
-    </div>
-  </article>
-  
-  <article class="person-card" style="--index: 24">
-    <div class="person-card__top">
-      <span class="person-card__no">N° 25</span>
-      <span class="person-card__star" aria-hidden="true">✦</span>
-      <span class="person-card__club">YvY</span>
-    </div>
-
-    
-    <a class="portrait" href="media/images/95802a8dd970408b8dfb42140323e9fc.webp" target="_blank" rel="noopener" aria-label="查看 Mohi 的展示图">
-      <img src="media/thumbs/95802a8dd970408b8dfb42140323e9fc.webp" alt="Mohi 的展示图" loading="lazy" decoding="async" fetchpriority="low">
-      <span class="portrait__view" aria-hidden="true">查看原图</span>
-    </a>
-    
-
-    <div class="person-card__body">
-      <div class="person-card__name-row">
-        <h3 class="person-card__name">Mohi</h3>
-        <span class="person-card__rule" aria-hidden="true"></span>
-      </div>
-
-      <div class="tag-row">
-        
-        <span class="tag tag--rank"><span class="sr-only">段位：</span>四阶</span>
-        
-        
-        <span class="tag tag--service"><span class="sr-only">玩法：</span>娱乐</span>
-        
-        
-        <span class="tag tag--faction"><span class="sr-only">阵营：</span>求生 加页</span>
-        
-      </div>
-
-      
-      <div class="voice voice--empty">
-        <span class="voice__empty-icon" aria-hidden="true">♪</span>
-        <span>语音介绍 · 待上传</span>
-      </div>
-      
-    </div>
-  </article>
-  
-  <article class="person-card" style="--index: 25">
-    <div class="person-card__top">
-      <span class="person-card__no">N° 26</span>
-      <span class="person-card__star" aria-hidden="true">✦</span>
-      <span class="person-card__club">YvY</span>
-    </div>
-
-    
-    <a class="portrait" href="media/images/362bf9d9ba06432dab60457e8988918a.webp" target="_blank" rel="noopener" aria-label="查看 鱼 的展示图">
-      <img src="media/thumbs/362bf9d9ba06432dab60457e8988918a.webp" alt="鱼 的展示图" loading="lazy" decoding="async" fetchpriority="low">
-      <span class="portrait__view" aria-hidden="true">查看原图</span>
-    </a>
-    
-
-    <div class="person-card__body">
-      <div class="person-card__name-row">
-        <h3 class="person-card__name">鱼</h3>
-        <span class="person-card__rule" aria-hidden="true"></span>
-      </div>
-
-      <div class="tag-row">
-        
-        <span class="tag tag--rank"><span class="sr-only">段位：</span>四阶</span>
-        
-        
-        <span class="tag tag--service"><span class="sr-only">玩法：</span>娱乐</span>
-        
-        
-        <span class="tag tag--faction"><span class="sr-only">阵营：</span>求生</span>
-        
-      </div>
-
-      
-      <div class="voice voice--empty">
-        <span class="voice__empty-icon" aria-hidden="true">♪</span>
-        <span>语音介绍 · 待上传</span>
-      </div>
-      
-    </div>
-  </article>
-  
-  <article class="person-card" style="--index: 26">
-    <div class="person-card__top">
-      <span class="person-card__no">N° 27</span>
-      <span class="person-card__star" aria-hidden="true">✦</span>
-      <span class="person-card__club">YvY</span>
-    </div>
-
-    
-    <a class="portrait" href="media/images/dfd46380890041dc949303aad5350209.webp" target="_blank" rel="noopener" aria-label="查看 王文王 的展示图">
-      <img src="media/thumbs/dfd46380890041dc949303aad5350209.webp" alt="王文王 的展示图" loading="lazy" decoding="async" fetchpriority="low">
-      <span class="portrait__view" aria-hidden="true">查看原图</span>
-    </a>
-    
-
-    <div class="person-card__body">
-      <div class="person-card__name-row">
-        <h3 class="person-card__name">王文王</h3>
-        <span class="person-card__rule" aria-hidden="true"></span>
-      </div>
-
-      <div class="tag-row">
-        
-        <span class="tag tag--rank"><span class="sr-only">段位：</span>五阶</span>
-        
-        
-        <span class="tag tag--service"><span class="sr-only">玩法：</span>娱乐</span>
-        
-        
-        <span class="tag tag--faction"><span class="sr-only">阵营：</span>求生</span>
-        
-      </div>
-
-      
-      <div class="voice voice--empty">
-        <span class="voice__empty-icon" aria-hidden="true">♪</span>
-        <span>语音介绍 · 待上传</span>
-      </div>
-      
-    </div>
-  </article>
-  
-  <article class="person-card" style="--index: 27">
+  <article class="person-card" style="--index: 27" data-filter-faction="加页手记" data-filter-need="娱乐" data-filter-gender="女陪">
     <div class="person-card__top">
       <span class="person-card__no">N° 28</span>
       <span class="person-card__star" aria-hidden="true">✦</span>
@@ -1523,33 +1595,33 @@
     </div>
 
     
-    <a class="portrait" href="media/images/cfa7449bfb9746f7b0c46f64b63c363b.webp" target="_blank" rel="noopener" aria-label="查看 搁浅 的展示图">
-      <img src="media/thumbs/cfa7449bfb9746f7b0c46f64b63c363b.webp" alt="搁浅 的展示图" loading="lazy" decoding="async" fetchpriority="low">
+    <a class="portrait" href="media/images/bcc9eb07dca4464a81c04549f2fe64ef.webp" target="_blank" rel="noopener" aria-label="查看 念恨 的展示图">
+      <img src="media/thumbs/bcc9eb07dca4464a81c04549f2fe64ef.webp" alt="念恨 的展示图" loading="lazy" decoding="async" fetchpriority="low">
       <span class="portrait__view" aria-hidden="true">查看原图</span>
     </a>
     
 
     <div class="person-card__body">
       <div class="person-card__name-row">
-        <h3 class="person-card__name">搁浅</h3>
+        <h3 class="person-card__name">念恨</h3>
         <span class="person-card__rule" aria-hidden="true"></span>
       </div>
 
       <div class="tag-row">
         
-        <span class="tag tag--rank"><span class="sr-only">段位：</span>四阶</span>
+        <span class="tag tag--rank"><span class="sr-only">段位：</span>五阶</span>
         
         
         <span class="tag tag--service"><span class="sr-only">玩法：</span>娱乐</span>
         
         
-        <span class="tag tag--faction"><span class="sr-only">阵营：</span>求生 加页</span>
+        <span class="tag tag--faction"><span class="sr-only">阵营：</span>加页</span>
         
       </div>
 
       
-      <div class="voice" data-audio-url="media/audio/e937ed79ee5444e99871918a8d9eda3a.mp3">
-        <button class="voice__toggle" type="button" aria-label="播放 搁浅 的语音介绍" aria-pressed="false">
+      <div class="voice" data-audio-url="media/audio/e670d89f81b344e0b3f77c964338f664.mp3">
+        <button class="voice__toggle" type="button" aria-label="播放 念恨 的语音介绍" aria-pressed="false">
           <svg class="voice__icon voice__icon--play" viewbox="0 0 20 20" aria-hidden="true">
             <path d="M7 4.4v11.2c0 .8.9 1.3 1.6.9l8.4-5.6c.6-.4.6-1.4 0-1.8L8.6 3.5C7.9 3.1 7 3.6 7 4.4Z" fill="currentColor"></path>
           </svg>
@@ -1566,14 +1638,14 @@
           <div class="voice__wave" aria-hidden="true">
             <span style="--h: 29%"></span><span style="--h: 66%"></span><span style="--h: 39%"></span><span style="--h: 76%"></span><span style="--h: 49%"></span><span style="--h: 22%"></span><span style="--h: 59%"></span><span style="--h: 32%"></span><span style="--h: 69%"></span><span style="--h: 42%"></span><span style="--h: 79%"></span><span style="--h: 52%"></span><span style="--h: 25%"></span><span style="--h: 62%"></span><span style="--h: 35%"></span><span style="--h: 72%"></span><span style="--h: 45%"></span><span style="--h: 18%"></span><span style="--h: 55%"></span><span style="--h: 28%"></span><span style="--h: 65%"></span><span style="--h: 38%"></span>
           </div>
-          <input class="voice__seek" type="range" min="0" max="1000" value="0" step="1" aria-label="搁浅 的语音播放进度" disabled>
+          <input class="voice__seek" type="range" min="0" max="1000" value="0" step="1" aria-label="念恨 的语音播放进度" disabled>
         </div>
       </div>
       
     </div>
   </article>
   
-  <article class="person-card" style="--index: 28">
+  <article class="person-card" style="--index: 28" data-filter-faction="求生" data-filter-need="技术" data-filter-gender="男陪|代打">
     <div class="person-card__top">
       <span class="person-card__no">N° 29</span>
       <span class="person-card__star" aria-hidden="true">✦</span>
@@ -1581,21 +1653,21 @@
     </div>
 
     
-    <a class="portrait" href="media/images/b030a3c450654d93bcd4f6581006eb0c.webp" target="_blank" rel="noopener" aria-label="查看 U 的展示图">
-      <img src="media/thumbs/b030a3c450654d93bcd4f6581006eb0c.webp" alt="U 的展示图" loading="lazy" decoding="async" fetchpriority="low">
+    <a class="portrait" href="media/images/b5ccd0388fc145c7b139c78495263787.webp" target="_blank" rel="noopener" aria-label="查看 菠菜 的展示图">
+      <img src="media/thumbs/b5ccd0388fc145c7b139c78495263787.webp" alt="菠菜 的展示图" loading="lazy" decoding="async" fetchpriority="low">
       <span class="portrait__view" aria-hidden="true">查看原图</span>
     </a>
     
 
     <div class="person-card__body">
       <div class="person-card__name-row">
-        <h3 class="person-card__name">U</h3>
+        <h3 class="person-card__name">菠菜</h3>
         <span class="person-card__rule" aria-hidden="true"></span>
       </div>
 
       <div class="tag-row">
         
-        <span class="tag tag--rank"><span class="sr-only">段位：</span>六阶</span>
+        <span class="tag tag--rank"><span class="sr-only">段位：</span>巅七百星</span>
         
         
         <span class="tag tag--service"><span class="sr-only">玩法：</span>技术</span>
@@ -1606,26 +1678,9 @@
       </div>
 
       
-      <div class="voice" data-audio-url="media/audio/42e03c8466154a7696fc30fabf8ea593.mp3">
-        <button class="voice__toggle" type="button" aria-label="播放 U 的语音介绍" aria-pressed="false">
-          <svg class="voice__icon voice__icon--play" viewbox="0 0 20 20" aria-hidden="true">
-            <path d="M7 4.4v11.2c0 .8.9 1.3 1.6.9l8.4-5.6c.6-.4.6-1.4 0-1.8L8.6 3.5C7.9 3.1 7 3.6 7 4.4Z" fill="currentColor"></path>
-          </svg>
-          <svg class="voice__icon voice__icon--pause" viewbox="0 0 20 20" aria-hidden="true">
-            <rect x="5" y="4" width="3.6" height="12" rx=".8" fill="currentColor"></rect>
-            <rect x="11.4" y="4" width="3.6" height="12" rx=".8" fill="currentColor"></rect>
-          </svg>
-        </button>
-        <div class="voice__panel">
-          <div class="voice__meta">
-            <span class="voice__title">语音介绍</span>
-            <span class="voice__time">00:00 / --:--</span>
-          </div>
-          <div class="voice__wave" aria-hidden="true">
-            <span style="--h: 29%"></span><span style="--h: 66%"></span><span style="--h: 39%"></span><span style="--h: 76%"></span><span style="--h: 49%"></span><span style="--h: 22%"></span><span style="--h: 59%"></span><span style="--h: 32%"></span><span style="--h: 69%"></span><span style="--h: 42%"></span><span style="--h: 79%"></span><span style="--h: 52%"></span><span style="--h: 25%"></span><span style="--h: 62%"></span><span style="--h: 35%"></span><span style="--h: 72%"></span><span style="--h: 45%"></span><span style="--h: 18%"></span><span style="--h: 55%"></span><span style="--h: 28%"></span><span style="--h: 65%"></span><span style="--h: 38%"></span>
-          </div>
-          <input class="voice__seek" type="range" min="0" max="1000" value="0" step="1" aria-label="U 的语音播放进度" disabled>
-        </div>
+      <div class="voice voice--empty">
+        <span class="voice__empty-icon" aria-hidden="true">♪</span>
+        <span>语音介绍 · 待上传</span>
       </div>
       
     </div>
@@ -1633,6 +1688,10 @@
   
 </div>
 
+        </div>
+        <div class="filter-empty" id="filterEmpty" hidden>
+          <p class="filter-empty__title">当前筛选下暂无成员</p>
+          <p class="filter-empty__copy">重新选择上方词条试试。若仍为空，可能是成员尚未补充筛选标签。</p>
         </div>
       </div>
     </section>
@@ -1677,17 +1736,10 @@
         
         </div>
       <p class="site-footer__copy">© 2026 YvY 羽翼国度. 离线展示版 · 封存于 2026-12-29。</p>
-      <p class="site-footer__credit">BGM：<a href="https://music.163.com/song?id=505399278" target="_blank" rel="noopener">Sunset Bridge (Very Comfortable Mix For AKG)</a> · 小塚良太</p>
-    </div>
+    <p class="site-footer__credit">BGM：<a href="https://music.163.com/song?id=505399278" target="_blank" rel="noopener">Sunset Bridge (Very Comfortable Mix For AKG)</a> · 小塚良太</p></div>
   </footer>
 
   <div class="site-toast" id="siteToast" role="status" aria-live="polite"></div>
   <div class="sr-only" id="liveStatus" role="status" aria-live="polite"></div>
-<div class="offline-lightbox" id="offlineLightbox" role="dialog" aria-modal="true" aria-label="查看成员展示图" hidden="hidden"><button class="offline-lightbox__close" type="button" aria-label="关闭原图">×</button><img class="offline-lightbox__image" alt=""><p class="offline-lightbox__caption"></p></div>
-  <button class="bgm-toggle" id="bgmToggle" type="button" aria-label="播放背景音乐" aria-pressed="false" aria-controls="siteBgm" title="背景音乐：Sunset Bridge (Very Comfortable Mix For AKG) · 小塚良太">
-    <span class="bgm-toggle__bars" aria-hidden="true"><i></i><i></i><i></i></span>
-    <span class="bgm-toggle__label">BGM</span>
-  </button>
-  <audio id="siteBgm" src="media/audio/bgm-sunset-bridge.mp3" loop preload="none"></audio>
-</body>
+<div class="offline-lightbox" id="offlineLightbox" role="dialog" aria-modal="true" aria-label="查看成员展示图" hidden="hidden"><button class="offline-lightbox__close" type="button" aria-label="关闭原图">×</button><img class="offline-lightbox__image" alt=""><p class="offline-lightbox__caption"></p></div><button class="bgm-toggle" id="bgmToggle" type="button" aria-label="播放背景音乐" aria-pressed="false" aria-controls="siteBgm" title="背景音乐：Sunset Bridge (Very Comfortable Mix For AKG) · 小塚良太"><span class="bgm-toggle__bars" aria-hidden="true"><i></i><i></i><i></i></span><span class="bgm-toggle__label">BGM</span></button><audio id="siteBgm" src="media/audio/bgm-sunset-bridge.mp3" loop="loop" preload="none"></audio></body>
 </html>
