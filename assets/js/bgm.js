@@ -100,6 +100,13 @@
     }
   });
 
+  const entryButton = document.getElementById('entryButton');
+  if (entryButton) {
+    entryButton.addEventListener('click', () => {
+      if (audio.paused) startMusic();
+    });
+  }
+
   audio.addEventListener('play', () => setPlaying(true));
   audio.addEventListener('pause', () => setPlaying(false));
   audio.addEventListener('ended', () => setPlaying(false));
@@ -110,13 +117,15 @@
   });
   syncDucking();
 
-  window.addEventListener(
-    'load',
-    () => {
-      // Browsers (especially iOS/WeChat) block sound autoplay; the visible
-      // button is the reliable way to start the background music.
-      showHint('♪ 点右上角 BGM 播放背景音乐');
-    },
-    { once: true }
-  );
+  if (!document.getElementById('entryGate')) {
+    window.addEventListener(
+      'load',
+      () => {
+        // Browsers (especially iOS/WeChat) block sound autoplay; the visible
+        // button is the reliable way to start the background music.
+        showHint('♪ 点右上角 BGM 播放背景音乐');
+      },
+      { once: true }
+    );
+  }
 })();
