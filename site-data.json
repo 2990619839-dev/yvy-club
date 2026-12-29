@@ -1,5 +1,5 @@
 {
-  "revision": 73,
+  "revision": 78,
   "settings": {
     "tagline": "以羽为誓，陪你再开一局。",
     "contact": "团长微信：B109288"
@@ -393,9 +393,9 @@
       "playstyle": "娱乐",
       "faction": "求生 加页",
       "image": "b1cbcb88b4244dd1ad9e6d9cb7f2519d.webp",
-      "audio": null,
+      "audio": "484f962d32514fb9837c465f5425d896.mp3",
       "created_at": "2026-12-28T15:46:52+00:00",
-      "updated_at": "2026-12-28T19:46:46+00:00",
+      "updated_at": "2026-12-29T08:57:28+00:00",
       "filter_faction": [
         "求生",
         "加页手记"
@@ -539,9 +539,9 @@
       "playstyle": "娱乐",
       "faction": "求生 加页",
       "image": "a1a84745a82843809c2f8e5634bf6faa.webp",
-      "audio": null,
+      "audio": "621117158f02498b9722ecf0a4cce9dd.mp3",
       "created_at": "2026-12-28T15:59:35+00:00",
-      "updated_at": "2026-12-28T19:52:21+00:00",
+      "updated_at": "2026-12-29T09:02:52+00:00",
       "filter_faction": [
         "求生",
         "加页手记"
@@ -582,9 +582,9 @@
       "playstyle": "陪玩",
       "faction": "求生 加页",
       "image": "32a11d09f530479d8dfbe78943f7ca32.webp",
-      "audio": null,
+      "audio": "9d3c242157f547ab9db07c26cf745f3e.mp3",
       "created_at": "2026-12-28T16:05:20+00:00",
-      "updated_at": "2026-12-28T19:53:41+00:00",
+      "updated_at": "2026-12-29T09:03:19+00:00",
       "filter_faction": [
         "求生",
         "加页手记"
@@ -615,6 +615,48 @@
       "filter_gender": [
         "男陪",
         "代打"
+      ]
+    },
+    {
+      "id": "bef11b66bf944d1bb0ebeeaadc975e75",
+      "name": "屿沉",
+      "rank": "历巅",
+      "playstyle": "陪玩 代打",
+      "faction": "求生",
+      "image": "2a4ede9676854512b9cbf445658f0fba.webp",
+      "audio": "f6c4e5570bfe44bea872b5658236b969.mp3",
+      "created_at": "2026-12-29T08:59:36+00:00",
+      "updated_at": "2026-12-29T08:59:36+00:00",
+      "filter_faction": [
+        "求生"
+      ],
+      "filter_need": [
+        "技术",
+        "娱乐"
+      ],
+      "filter_gender": [
+        "男陪",
+        "代打"
+      ]
+    },
+    {
+      "id": "f86584ce687d412c855c4374a87dc3a0",
+      "name": "阿凪",
+      "rank": "",
+      "playstyle": "陪玩",
+      "faction": "加页",
+      "image": "2d6d7339714c450ab88ea3c2acfa5d73.webp",
+      "audio": null,
+      "created_at": "2026-12-29T09:02:20+00:00",
+      "updated_at": "2026-12-29T09:02:20+00:00",
+      "filter_faction": [
+        "加页手记"
+      ],
+      "filter_need": [
+        "娱乐"
+      ],
+      "filter_gender": [
+        "男陪"
       ]
     }
   ]
