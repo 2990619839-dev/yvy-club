@@ -115,7 +115,7 @@
     () => {
       // Browsers (especially iOS/WeChat) block sound autoplay; the visible
       // button is the reliable way to start the background music.
-      showHint('♪ 点右下角 BGM 播放背景音乐');
+      showHint('♪ 点右上角 BGM 播放背景音乐');
     },
     { once: true }
   );
